@@ -5,7 +5,7 @@
       "p": false
     },
     "pokemon-tcg-quajutsu-feelinareex-4er-tin-30-jahre-de-random-limit-2-person-preorder-16-09-2026-beschreibung-lesen": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-booster-bundle-30-jahre-de-random-limit-1-person-preorder-02-10-2026-beschreibung-lesen": {
@@ -13,7 +13,7 @@
       "p": false
     },
     "pokemon-tcg-ordner-kollektion-30-jahre-de-random-limit-1-person-preorder-02-10-2026-beschreibung-lesen": {
-      "a": true,
+      "a": false,
       "p": true
     },
     "pokemon-tcg-prismatische-entwicklungen-kp8-5-super-premium-kollektion-de-limit-1-person": {
@@ -204,6 +204,10 @@
     }
   },
   "CardCosmos::ALL": {
+    "pokemon-flinke-fauste-prerelease": {
+      "a": true,
+      "p": false
+    },
     "pokemon-wundervolle-gewasser-mini-tin-deutsch": {
       "a": false,
       "p": false
@@ -4230,10 +4234,6 @@
       "a": true,
       "p": false
     },
-    "pokemon-paldean-fates-elite-trainer-box": {
-      "a": false,
-      "p": false
-    },
     "pokemon-phantasmal-flames-display-englisch": {
       "a": true,
       "p": false
@@ -4285,7 +4285,7 @@
       "p": false
     },
     "pokemon-wachsendes-chaos-display": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-entwicklungen-in-paldea-display1": {
@@ -5266,10 +5266,6 @@
       "a": true,
       "p": false
     },
-    "pokemon-nebel-der-sagen-booster-de": {
-      "a": false,
-      "p": false
-    },
     "pokemon-miracle-journey-slim-booster-cn": {
       "a": true,
       "p": false
@@ -5571,7 +5567,7 @@
       "p": false
     },
     "pokemon-30-jahre-top-trainer-box-deutsch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30th-celebration-elite-trainer-box-englisch": {
@@ -6386,6 +6382,14 @@
     }
   },
   "Cardcorner::ALL": {
+    "pokemon-30-jahre-ultra-premium-kollektion-nacht-de": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30-jahre-ultra-premium-kollektion-tag-de": {
+      "a": true,
+      "p": false
+    },
     "pokemon-reisegefahrten-build-battle-de": {
       "a": true,
       "p": false
@@ -7441,7 +7445,7 @@
       "p": false
     },
     "pokemon-mega-evolution-delta-reign-booster-box": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-30th-celebration-booster-box-kor": {
@@ -11225,7 +11229,7 @@
       "p": false
     },
     "pokemon-back-to-school-erasers-blister": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-delta-reign-elite-trainer-box": {
@@ -11389,7 +11393,7 @@
       "p": false
     },
     "pokemon-prismatic-evolutions-elite-trainer-box": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-prismatic-evolutions-booster-bundle": {
@@ -11409,7 +11413,7 @@
       "p": false
     },
     "pokemon-prismatic-evolutions-mini-tin-display": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-151-blooming-waters-premium-collection": {
