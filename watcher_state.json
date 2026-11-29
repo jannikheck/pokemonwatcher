@@ -5507,7 +5507,7 @@
       "p": false
     },
     "pokemon-delta-herrschaft-top-trainer-box-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-delta-herrschaft-3er-blister-jurob-de": {
@@ -5539,7 +5539,7 @@
       "p": false
     },
     "pokemon-30-jahre-poster-kollektion-deutsch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-tag-nacht-tin-bundle-deutsch": {
@@ -5627,7 +5627,7 @@
       "p": false
     },
     "pokemon-dunkelnacht-top-trainer-box-de-mega-entwicklung-major-cards-tcg": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-dunkelnacht-boosterbundle-de-major-cards-tcg": {
@@ -6391,11 +6391,11 @@
   },
   "Cardcorner::ALL": {
     "pokemon-30-jahre-ultra-premium-kollektion-nacht-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-ultra-premium-kollektion-tag-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-reisegefahrten-build-battle-de": {
@@ -6491,7 +6491,7 @@
       "p": false
     },
     "pokemon-30-jahre-nacht-tin-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-tin-de": {
@@ -8722,6 +8722,10 @@
     }
   },
   "Templars Arena::ALL": {
+    "delta-reign-pokemon-bundle-english": {
+      "a": true,
+      "p": false
+    },
     "bundle-upc-day-night": {
       "a": true,
       "p": false
@@ -11569,7 +11573,7 @@
       "p": false
     },
     "pokemon-charizard-ex-special-collection": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-charizard-ultra-premium-collection-box": {
