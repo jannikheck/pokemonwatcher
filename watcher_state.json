@@ -4955,7 +4955,7 @@
       "p": false
     },
     "pokemon-30-jahre-booster-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-csv9-stellar-crystal-slim-booster-s-chn": {
@@ -11233,7 +11233,7 @@
   },
   "BESCARDS::ALL": {
     "pokemon-phantasmal-flames-elite-trainer-box": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-black-bolt-elite-trainer-box": {
@@ -11577,7 +11577,7 @@
       "p": false
     },
     "pokemon-charizard-ex-super-premium-collection": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-clay-burst-booster-box-kr": {
