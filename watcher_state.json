@@ -1720,6 +1720,14 @@
     }
   },
   "CrispyCards::ALL": {
+    "pokemon-build-and-battle-box-mega-entwicklung-de": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-build-and-battle-box-fatale-flammen-de": {
+      "a": true,
+      "p": false
+    },
     "pokemon-30-jahre-ordner-kollektion-de": {
       "a": true,
       "p": false
@@ -1733,7 +1741,7 @@
       "p": false
     },
     "pokemon-delta-herrschaft-top-trainer-box-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30-jahre-2-pack-blister-de": {
@@ -3089,7 +3097,7 @@
       "p": false
     },
     "pokemon-fatale-flammen-display-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-mega-lucario-figuren-kollektion-de": {
@@ -5467,7 +5475,7 @@
       "p": false
     },
     "pokemon-delta-herrschaft-display-36er-de-b-ware-folienbeschadigung": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-ultra-premium-kollektion-nacht-nachtara-ex-de": {
@@ -5727,7 +5735,7 @@
       "p": false
     },
     "pokemon-sealed-151-mini-tin-display-sealed": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-me02-mega-entwicklung-ultra-premium-kollektion-mega-glurak-x-ex-deutsch": {
@@ -7044,6 +7052,22 @@
     }
   },
   "Otakura::ALL": {
+    "megaevoluzione-colpi-danzanti-bustina-paper-sleeve-ita": {
+      "a": true,
+      "p": false
+    },
+    "megaevoluzione-colpi-danzanti-blister-3-buste-ita": {
+      "a": true,
+      "p": false
+    },
+    "megaevoluzione-colpi-danzanti-bundle-6-buste-ita": {
+      "a": true,
+      "p": false
+    },
+    "megaevoluzione-colpi-danzanti-box-36-buste-ita": {
+      "a": true,
+      "p": false
+    },
     "bundle-dominio-delta-set-allenatore-fuoriclasse-bundle-6-buste-30-anniversario-ita": {
       "a": true,
       "p": false
