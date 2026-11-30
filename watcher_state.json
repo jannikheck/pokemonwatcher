@@ -96,35 +96,35 @@
   "Feenturm::ALL": {
     "pokemon-tcg-mega-evolution-flowing-fists-top-trainer-box-deutsch-exklusiver-bundartikel": {
       "a": false,
-      "p": false
+      "p": true
     },
     "pokemon-tcg-mega-evolution-flowing-fists-booster-bundle-deutsch-exklusiver-bundartikel": {
       "a": false,
-      "p": false
+      "p": true
     },
     "pokemon-tcg-mega-evolution-flowing-fists-3er-blister-deutsch-exklusiver-bundartikel": {
       "a": false,
-      "p": false
+      "p": true
     },
     "pokemon-tcg-mega-evolution-flowing-fists-booster-display-deutsch-exklusiver-bundartikel": {
       "a": false,
-      "p": false
+      "p": true
     },
     "pokemon-tcg-mega-evolution-flowing-fists-booster-display-englisch-exklusiver-bundartikel": {
       "a": false,
-      "p": false
+      "p": true
     },
     "pokemon-tcg-mega-evolution-flowing-fists-3er-blister-englisch-exklusiver-bundartikel": {
       "a": false,
-      "p": false
+      "p": true
     },
     "pokemon-tcg-mega-evolution-flowing-fists-booster-bundle-englisch-exklusiver-bundartikel-kopie": {
       "a": false,
-      "p": false
+      "p": true
     },
     "pokemon-tcg-mega-evolution-flowing-fists-elite-trainer-box-englisch-exklusiver-bundartikel": {
       "a": false,
-      "p": false
+      "p": true
     },
     "pokemon-mega-entwicklung-optimale-ordnung-top-trainer-box-deutsch": {
       "a": false,
@@ -7051,7 +7051,7 @@
   },
   "TCG Stadium::ALL": {
     "empty-pokemon-tcg-poke-ball-tin-styles-may-vary-no-cards": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "empty-pokemon-tcg-tin-assorted-styles-no-cards-3-each": {
@@ -11244,6 +11244,22 @@
     }
   },
   "BESCARDS::ALL": {
+    "pokemon-tcg-sword-shield-12-5-crown-zenith-pin-collection-12-units": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-crown-zenith-v-box-regieleki-regidrago": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-mega-evolution-booster-box-18-boosters": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-darkness-ablaze-half-booster-box-18-boosters": {
+      "a": false,
+      "p": false
+    },
     "pokemon-evolving-skies-half-booster-box-18-packs": {
       "a": false,
       "p": false
@@ -11481,7 +11497,7 @@
       "p": false
     },
     "pokemon-prismatic-evolutions-elite-trainer-box": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-prismatic-evolutions-booster-bundle": {
@@ -11537,7 +11553,7 @@
       "p": false
     },
     "pokemon-2-pack-pin-blister-jirachi-celebi": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-ancient-roar-booster-box-kr": {
@@ -11693,10 +11709,6 @@
       "p": false
     },
     "pokemon-cynthias-garchomp-ex-premium-collection": {
-      "a": false,
-      "p": false
-    },
-    "bundle-de-6-boosters-destinees-de-paldea-carte-pokemon-vf-frans": {
       "a": false,
       "p": false
     }
