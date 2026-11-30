@@ -1720,6 +1720,14 @@
     }
   },
   "CrispyCards::ALL": {
+    "pokemon-delta-reign-display-eng": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-delta-reign-elite-trainer-box-eng": {
+      "a": true,
+      "p": false
+    },
     "pokemon-build-and-battle-box-mega-entwicklung-de": {
       "a": true,
       "p": false
@@ -5539,7 +5547,7 @@
       "p": false
     },
     "pokemon-30-jahre-poster-kollektion-deutsch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30-jahre-tag-nacht-tin-bundle-deutsch": {
@@ -11236,6 +11244,58 @@
     }
   },
   "BESCARDS::ALL": {
+    "pokemon-evolving-skies-half-booster-box-18-packs": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-hidden-potential-tin-2022": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-go-mini-tin-display": {
+      "a": false,
+      "p": false
+    },
+    "pokemon": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-tcg-arceus-v-figure-collection-box": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-go-special-team-collection": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-go-radiant-eevee-collection-box": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-shining-fates-pikachu-v-box": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-25th-celebration-mini-tin-display": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-25th-celebration-dragapult-prime-collection-box": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-25th-celebration-walmart-toy-tin-random-art": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-25th-celebrations-deluxe-pin-collection": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-25th-celebration-premium-figure-collection-pikachu": {
+      "a": false,
+      "p": false
+    },
     "pokemon-phantasmal-flames-elite-trainer-box": {
       "a": true,
       "p": false
@@ -11637,26 +11697,6 @@
       "p": false
     },
     "bundle-de-6-boosters-destinees-de-paldea-carte-pokemon-vf-frans": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-destined-rivals-3-booster-blister-1-willekeurig": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-destined-rivals-booster-box": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-destined-rivals-booster-bundle": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-destined-rivals-booster-pack": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-destined-rivals-checkalane-blister-pack-1-willekeurig": {
       "a": false,
       "p": false
     }
