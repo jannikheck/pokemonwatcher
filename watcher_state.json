@@ -9,7 +9,7 @@
       "p": false
     },
     "pokemon-tcg-booster-bundle-30-jahre-de-random-limit-1-person-preorder-02-10-2026-beschreibung-lesen": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-ordner-kollektion-30-jahre-de-random-limit-1-person-preorder-02-10-2026-beschreibung-lesen": {
@@ -33,7 +33,7 @@
       "p": false
     },
     "pokemon-tcg-ex-kollektion-30-jahre-de-random-limit-2-person-preorder-16-09-2026-beschreibung-lesen": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-mega-evolution-pitch-black-me05-elite-trainer-box-en-preorder-17-07-26-limit-1-kunde": {
@@ -193,14 +193,6 @@
     "pokemon-30th-celebration-elite-trainer-box-deutsch-jetzt-vorbestellen": {
       "a": false,
       "p": true
-    },
-    "pokemon-tcg-30th-celebration-booster-display-de-vorbestellung": {
-      "a": false,
-      "p": true
-    },
-    "pokemon-glurak-ex-super-premium-kollektion-deutsch-kopie": {
-      "a": false,
-      "p": false
     }
   },
   "CardCosmos::ALL": {
@@ -261,15 +253,15 @@
       "p": false
     },
     "pokemon-30-jahre-set-ditto-premium-kollektion-deutsch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-set-figuren-kollektion-mewtu-deutsch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-set-figuren-kollektion-mew-deutsch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-set-ordner-kollektion-deutsch": {
@@ -321,7 +313,7 @@
       "p": false
     },
     "pokemon-30th-anniversary-collection-20er-display-japanisch-16-pocket-zip-premium-leather-binder-pink": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-anniversary-celebration-booster-pack-tchn": {
@@ -421,7 +413,7 @@
       "p": false
     },
     "pokemon-vmax-climax-booster-display-koreanisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-violet-ex-booster-display-koreanisch": {
@@ -1335,10 +1327,6 @@
     "pokemon-twilight-masquerade-booster-display-englisch": {
       "a": false,
       "p": false
-    },
-    "pokemon-weg-des-champs-passbeck-arena-spezial-pin-kollektion-deutsch": {
-      "a": true,
-      "p": false
     }
   },
   "TradingToys::ALL": {
@@ -1720,6 +1708,10 @@
     }
   },
   "CrispyCards::ALL": {
+    "yu-gi-oh-special-booster-glorious-victors-display-24-boosters-eng": {
+      "a": true,
+      "p": false
+    },
     "pokemon-delta-reign-display-eng": {
       "a": true,
       "p": false
@@ -4234,6 +4226,18 @@
     }
   },
   "Pokitrio::ALL": {
+    "pokemon-30-jahre-poster-kollektion-deutsch": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30-jahre-feelinara-ex-kollektion-deutsch-deutsch": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30-jahre-quajutsu-ex-kollektion-deutsch": {
+      "a": true,
+      "p": false
+    },
     "pokemon-ewige-rivalen-display-deutsche-version-de": {
       "a": true,
       "p": false
@@ -4635,7 +4639,7 @@
       "p": false
     },
     "pokemon-30-jahre-ditto-premium-kollektion-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-celebration-ultra-premium-kollektion-psyana-de": {
@@ -4823,7 +4827,7 @@
       "p": false
     },
     "pokemon-30th-celebration-display-s-chn-vorbestellung-release-ende-september-2026": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-weisse-flammen-ordner-kollektion-de": {
@@ -4859,7 +4863,7 @@
       "p": false
     },
     "pokemon-crown-zenith-booster-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-gem-pack-vol-1-promo-booster-cn": {
@@ -4963,7 +4967,7 @@
       "p": false
     },
     "pokemon-30-jahre-booster-eng": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-csv9-stellar-crystal-slim-booster-s-chn": {
@@ -5356,6 +5360,10 @@
     }
   },
   "CardBuddies::ALL": {
+    "mega-entwicklungen-delta-herrschaft-top-trainer-box-de": {
+      "a": false,
+      "p": false
+    },
     "acryl-case-f-r-pokemon-regular-tin": {
       "a": false,
       "p": false
@@ -5377,10 +5385,6 @@
       "p": false
     },
     "30th-celebration-pokemon-center-elite-trainer-box-en": {
-      "a": false,
-      "p": false
-    },
-    "mega-entwicklungen-delta-herrschaft-top-trainer-box-de": {
       "a": false,
       "p": false
     },
@@ -5623,7 +5627,7 @@
       "p": false
     },
     "erhabene-helden-booster-bundle-display-de-10-bundles-60-boosterpacks-major-cards-tcg": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-pitch-black-booster-display-36-booster-en-major-cards-tcg": {
@@ -5793,7 +5797,7 @@
       "p": false
     },
     "eng-pokemon-sleeve-booster-destined-rivals-sv10": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "eng-pokemon-elite-trainer-box-prismatic-evolutions-sv8-5": {
@@ -9097,7 +9101,7 @@
       "p": false
     },
     "pokemon-deck-crafters-collection-meowth": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-perfect-order-booster-box": {
@@ -11553,7 +11557,7 @@
       "p": false
     },
     "pokemon-2-pack-pin-blister-jirachi-celebi": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-ancient-roar-booster-box-kr": {
