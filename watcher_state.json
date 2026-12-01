@@ -1269,7 +1269,7 @@
       "p": false
     },
     "pokemon-drachenwandel-top-trainer-box-segv-deutsch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-scarlet-violet-journey-together-enhanced-booster-box-en": {
@@ -4643,7 +4643,7 @@
       "p": false
     },
     "pokemon-30th-celebration-ultra-premium-kollektion-psyana-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-delta-reign-elite-trainer-box-eng": {
@@ -8734,6 +8734,10 @@
     }
   },
   "Templars Arena::ALL": {
+    "pokemon-mid-mid-autumn-moon-festival-gift-box-2026": {
+      "a": true,
+      "p": false
+    },
     "delta-reign-pokemon-bundle-english": {
       "a": true,
       "p": false
@@ -9083,10 +9087,6 @@
       "p": false
     },
     "acrylic-booster-bundle-display-for-pokemon-and-magic-display-anti-uv": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-ascended-heroes-booster-bundle-en": {
       "a": false,
       "p": false
     }
@@ -11653,7 +11653,7 @@
       "p": false
     },
     "pokemon-charizard-ex-special-collection": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-charizard-ultra-premium-collection-box": {
