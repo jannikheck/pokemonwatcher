@@ -196,6 +196,10 @@
     }
   },
   "CardCosmos::ALL": {
+    "pokemon-karmesin-purpur-maskerade-im-zwielicht-booster-bundle-deutsch": {
+      "a": false,
+      "p": false
+    },
     "pokemon-flinke-fauste-prerelease": {
       "a": true,
       "p": false
@@ -281,7 +285,7 @@
       "p": false
     },
     "pokemon-30th-celebration-m6a-booster-display-koreanisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-karmesin-purpur-151-zapdos-ex-kollektion-deutsch": {
@@ -1229,7 +1233,7 @@
       "p": false
     },
     "pokemon-30-jahre-ultra-premium-kollektion-tag-deutsch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-prismatische-entwicklungen-prem-figuren-kollektion-deutsch": {
@@ -1317,14 +1321,6 @@
       "p": false
     },
     "pokemon-v-power-evoli-v-tin-box-deutsch": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-armarouge-ex-premium-collection-en": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-twilight-masquerade-booster-display-englisch": {
       "a": false,
       "p": false
     }
@@ -1639,7 +1635,7 @@
       "p": false
     },
     "pokemon-sammelkartenspiel-pkm-me03-top-trainer-box": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-sammelkartenspiel-premium-poster-kollektion-mega-entwicklung-erhabene-helden-mega-lucario": {
@@ -4619,11 +4615,11 @@
       "p": false
     },
     "pokemon-30-jahre-mewtu-figuren-kollektion-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-mew-figuren-kollektion-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-day-2026-collection-eng": {
@@ -4639,10 +4635,6 @@
       "p": false
     },
     "pokemon-30-jahre-ditto-premium-kollektion-de": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-30th-celebration-ultra-premium-kollektion-psyana-de": {
       "a": false,
       "p": false
     },
@@ -4963,7 +4955,7 @@
       "p": false
     },
     "pokemon-30th-celebration-booster-bundle-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-booster-eng": {
@@ -5139,7 +5131,7 @@
       "p": false
     },
     "pokemon-brilliant-stars-sleeved-booster-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-journey-together-booster-eng": {
@@ -6249,7 +6241,7 @@
       "p": false
     },
     "pokeball-tin-2025-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "fatale-flammen-top-trainer-box-de": {
@@ -7340,10 +7332,6 @@
       "a": false,
       "p": false
     },
-    "calendario-avvento-pokemon-2025-it": {
-      "a": false,
-      "p": false
-    },
     "white-flare-elite-trainer-box-pokemon-eng": {
       "a": false,
       "p": false
@@ -7365,10 +7353,6 @@
       "p": false
     },
     "rivali-predestinati-set-allenatore-fuoriclasse-scarlatto-e-violetto-pokemon": {
-      "a": false,
-      "p": false
-    },
-    "collezione-torneo-premium-lylia-pokemon-it": {
       "a": false,
       "p": false
     },
@@ -7545,7 +7529,7 @@
       "p": false
     },
     "pokemon-mega-evolution-perfect-order-booster-bundle": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-scarlet-violet-7-stellar-crown-half-booster-box": {
@@ -7909,7 +7893,7 @@
       "p": false
     },
     "pokemon-scarlet-violet-stellar-miracle-booster-box-japansk": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-sword-shield-lost-abyss-booster-box-japansk": {
@@ -11325,7 +11309,7 @@
       "p": false
     },
     "pokemon-mega-latias-ex-box": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-25th-anniversary-celebrations-elite-trainer-box-damaged-seal": {
@@ -11337,7 +11321,7 @@
       "p": false
     },
     "pokemon-back-to-school-erasers-blister": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-delta-reign-elite-trainer-box": {
@@ -11501,7 +11485,7 @@
       "p": false
     },
     "pokemon-prismatic-evolutions-elite-trainer-box": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-prismatic-evolutions-booster-bundle": {
@@ -11727,7 +11711,7 @@
       "p": false
     },
     "pokemon-tcg-30th-celebration-day-ultra-premium-collection": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-tcg-30th-celebration-night-ultra-premium-collection": {
@@ -11767,7 +11751,7 @@
       "p": false
     },
     "pokemon-tcg-30th-celebration-elite-trainer-box": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-tcg-scarlet-violet-destined-rivals-elite-trainer-box": {
