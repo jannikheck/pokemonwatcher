@@ -13,7 +13,7 @@
       "p": false
     },
     "pokemon-tcg-ordner-kollektion-30-jahre-de-random-limit-1-person-preorder-02-10-2026-beschreibung-lesen": {
-      "a": false,
+      "a": true,
       "p": true
     },
     "pokemon-tcg-prismatische-entwicklungen-kp8-5-super-premium-kollektion-de-limit-1-person": {
@@ -973,7 +973,7 @@
       "p": false
     },
     "pokemon-abyss-eye-jpn-bundle-mit-9-pocket-binder-lila": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-scarlet-violet-destined-rivals-checklane-blister-zarude-en": {
@@ -1309,18 +1309,6 @@
       "p": false
     },
     "pokemon-v-power-pikachu-v-tin-box-deutsch": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-palafin-ex-collection-en": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-maskerade-im-zwielicht-booster-display-deutsch": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-v-power-evoli-v-tin-box-deutsch": {
       "a": false,
       "p": false
     }
@@ -4703,7 +4691,7 @@
       "p": false
     },
     "pokemon-silver-tempest-booster-eng-1": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-dschungel-light-booster-knnuddeluff-de": {
@@ -4955,7 +4943,7 @@
       "p": false
     },
     "pokemon-30th-celebration-booster-bundle-eng": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30-jahre-booster-eng": {
@@ -5352,6 +5340,10 @@
     }
   },
   "CardBuddies::ALL": {
+    "acryl-case-f-r-pokemon-ultra-premium-collection-box-charizard": {
+      "a": false,
+      "p": false
+    },
     "mega-entwicklungen-delta-herrschaft-top-trainer-box-de": {
       "a": false,
       "p": false
@@ -5789,7 +5781,7 @@
       "p": false
     },
     "eng-pokemon-sleeve-booster-destined-rivals-sv10": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "eng-pokemon-elite-trainer-box-prismatic-evolutions-sv8-5": {
@@ -7901,7 +7893,7 @@
       "p": false
     },
     "pokemon-scarlet-violet-night-wanderer-booster-box-japansk": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-mega-evolution-chaos-rising-booster-bundle": {
@@ -11317,7 +11309,7 @@
       "p": false
     },
     "pokemon-destined-rivals-elite-trainer-box-damaged-seal": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-back-to-school-erasers-blister": {
@@ -11337,11 +11329,11 @@
       "p": false
     },
     "pokemon-30th-celebration-ultra-premium-collection-set-of-2": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-eevee-evolutions-tin-2021-1-pc-random-art": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-celebration-mini-tin-1-pc": {
