@@ -53,7 +53,7 @@
       "p": false
     },
     "pokemon-tcg-mega-entwicklungen-wachsendes-chaos-me04-36er-display-de-vvk-22-05-26-limit-1-person": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-tcg-mega-zygarde-premium-kollektion-de-limit-1-kunde": {
@@ -197,7 +197,7 @@
   },
   "CardCosmos::ALL": {
     "pokemon-karmesin-purpur-maskerade-im-zwielicht-booster-bundle-deutsch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-flinke-fauste-prerelease": {
@@ -317,7 +317,7 @@
       "p": false
     },
     "pokemon-30th-anniversary-collection-20er-display-japanisch-16-pocket-zip-premium-leather-binder-pink": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30th-anniversary-celebration-booster-pack-tchn": {
@@ -701,7 +701,7 @@
       "p": false
     },
     "pokemon-mega-entwicklung-wachsendes-chaos-bundle-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-mega-entwicklung-wachsendes-chaos-top-trainer-box-deutsch": {
@@ -1173,7 +1173,7 @@
       "p": false
     },
     "pokemon-30-jahre-mew-figuren-kollektion-deutsch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-celebrations-prime-collection-englisch": {
@@ -1189,7 +1189,7 @@
       "p": false
     },
     "pokemon-30-jahre-mewtu-figuren-kollektion-deutsch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-mega-entwicklung-build-battle-box-deutsch": {
@@ -1205,7 +1205,7 @@
       "p": false
     },
     "pokemon-30-jahre-ditto-premium-kollektion-deutsch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-weg-des-champs-zwollock-v-kollektion-deutsch": {
@@ -1233,7 +1233,7 @@
       "p": false
     },
     "pokemon-30-jahre-ultra-premium-kollektion-tag-deutsch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-prismatische-entwicklungen-prem-figuren-kollektion-deutsch": {
@@ -1249,7 +1249,7 @@
       "p": false
     },
     "pokemon-30-jahre-mini-tin-box-zufaellige-variante-deutsch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-reisegefahrten-booster-display-deutsch": {
@@ -4602,20 +4602,12 @@
       "a": true,
       "p": false
     },
-    "pokemon-30-jahre-mewtu-figuren-kollektion-de": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-30-jahre-mew-figuren-kollektion-de": {
-      "a": false,
-      "p": false
-    },
     "pokemon-day-2026-collection-eng": {
       "a": true,
       "p": false
     },
     "pokemon-30th-celebration-ultra-premium-collection-espeon-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-top-trainer-box-de": {
@@ -4943,7 +4935,7 @@
       "p": false
     },
     "pokemon-30th-celebration-booster-bundle-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-booster-eng": {
@@ -7012,6 +7004,18 @@
     }
   },
   "Total Cards::ALL": {
+    "pokemon-heroic-charge-tin-mega-rayquaza-ex": {
+      "a": false,
+      "p": true
+    },
+    "pokemon-heroic-charge-tin-eevee-ex": {
+      "a": false,
+      "p": true
+    },
+    "pokemon-heroic-charge-tin-pikachu-ex": {
+      "a": false,
+      "p": true
+    },
     "pokemon-build-battle-stadium-random-used-empty-storage": {
       "a": true,
       "p": false
@@ -7169,7 +7173,7 @@
       "p": false
     },
     "bundle-set-allenatore-30-anniversario-buio-pesto-pokemon-tcg-ita": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-poster-collection-ita": {
@@ -7436,6 +7440,10 @@
     }
   },
   "TCGStore.se::ALL": {
+    "pokemon-mega-evolution-delta-reign-booster-bundle": {
+      "a": true,
+      "p": false
+    },
     "pokemon-tcg-30th-celebration-mewtwo-figure-collection": {
       "a": false,
       "p": false
@@ -8702,10 +8710,6 @@
     },
     "pokemon-sword-shield-11-lost-origin-3-pack-blister-weavile": {
       "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-3-obsidian-flames-3-pack-blister-eevee": {
-      "a": true,
       "p": false
     }
   },
@@ -11309,7 +11313,7 @@
       "p": false
     },
     "pokemon-destined-rivals-elite-trainer-box-damaged-seal": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-back-to-school-erasers-blister": {
@@ -11333,7 +11337,7 @@
       "p": false
     },
     "pokemon-eevee-evolutions-tin-2021-1-pc-random-art": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30th-celebration-mini-tin-1-pc": {
@@ -11533,7 +11537,7 @@
       "p": false
     },
     "pokemon-2-pack-pin-blister-jirachi-celebi": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-ancient-roar-booster-box-kr": {
@@ -11715,7 +11719,7 @@
       "p": false
     },
     "pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-30th-celebration-booster-bundle": {
