@@ -13,7 +13,7 @@
       "p": false
     },
     "pokemon-tcg-ordner-kollektion-30-jahre-de-random-limit-1-person-preorder-02-10-2026-beschreibung-lesen": {
-      "a": true,
+      "a": false,
       "p": true
     },
     "pokemon-tcg-prismatische-entwicklungen-kp8-5-super-premium-kollektion-de-limit-1-person": {
@@ -1295,22 +1295,6 @@
     "pokemon-miraidon-top-trainer-box-deutsch": {
       "a": false,
       "p": false
-    },
-    "pokemon-enhanced-marz-2025-2-pack-blister-de": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-pokemon-go-20er-display-japanisch": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-koraidon-top-trainer-box-deutsch": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-v-power-pikachu-v-tin-box-deutsch": {
-      "a": false,
-      "p": false
     }
   },
   "TradingToys::ALL": {
@@ -1893,7 +1877,7 @@
       "p": false
     },
     "pokemon-mega-krafte-tin-boxmega-zeraora-ex-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-mega-krafte-tin-box-mega-darkrai-ex-de": {
@@ -3909,7 +3893,7 @@
       "p": false
     },
     "pokemon-paradoxrift-premium-checklane-blister-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-hops-zacian-ex-kollektion-de": {
@@ -4591,10 +4575,6 @@
       "p": false
     },
     "pokemon-30th-celebration-sylveon-ex-tin-eng": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-30th-celebration-greninja-ex-tin-eng": {
       "a": true,
       "p": false
     },
@@ -5332,6 +5312,10 @@
     }
   },
   "CardBuddies::ALL": {
+    "pokemon-deckbau-kollektion-de": {
+      "a": false,
+      "p": false
+    },
     "acryl-case-f-r-pokemon-ultra-premium-collection-box-charizard": {
       "a": false,
       "p": false
@@ -5455,7 +5439,7 @@
   },
   "Major Cards TCG::ALL": {
     "pokemon-30-jahre-kampfdeck-nachtara-ex-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-kampfdeck-psiana-ex-victini-de": {
@@ -5475,7 +5459,7 @@
       "p": false
     },
     "pokemon-delta-herrschaft-boosterbundle-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-dream-painting-collection-eevee-friends-zh": {
@@ -5491,7 +5475,7 @@
       "p": false
     },
     "pokemon-30-jahre-mewtu-figuren-kollektion-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-delta-herrschaft-top-trainer-box-de": {
@@ -5511,15 +5495,15 @@
       "p": false
     },
     "pokemon-30th-celebration-greninja-ex-box-englisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-celebration-sylveon-ex-box-en": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-celebration-poster-collection-en": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-boosterbundle-de": {
@@ -7481,7 +7465,7 @@
       "p": false
     },
     "pokemon-tcg-30th-celebration-eevee-2-pack-blister": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-mega-evolution-pitch-black-3-pack-blister-binacle": {
@@ -8013,7 +7997,7 @@
       "p": false
     },
     "pokemon-tcg-pokemon-day-2026-collection": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "victini-svp208-pokemon-scarlet-violet-promo": {
@@ -8113,7 +8097,7 @@
       "p": false
     },
     "pokemon-mega-evolution-phantasmal-flames-premium-checklane-blister-pack-hydrapple": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-mega-venusaur-ex-premium-collection": {
@@ -11228,6 +11212,22 @@
     }
   },
   "BESCARDS::ALL": {
+    "pokemon-premium-premium-checklane-blister-1-willekeurig": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-astral-radiance-premium-checklane-blister-1-willekeurig": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-paradox-rift-premium-checklane-blister": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-pikachu-v-showcase-box": {
+      "a": true,
+      "p": false
+    },
     "pokemon-tcg-sword-shield-12-5-crown-zenith-pin-collection-12-units": {
       "a": false,
       "p": false
@@ -11689,10 +11689,6 @@
       "p": false
     },
     "pokemon-cyber-judge-booster-box-kr": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-cynthias-garchomp-ex-premium-collection": {
       "a": false,
       "p": false
     }
