@@ -65,7 +65,7 @@
       "p": false
     },
     "pokemon-tcg-phantasmal-flames-me02-booster-display-box-36-packs-en": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-prismatic-evolutions-sv8-5-super-premium-collection-en-limit": {
@@ -4566,6 +4566,14 @@
     }
   },
   "FantasiaCards::ALL": {
+    "pokemon-fusionsangriff-booster-de": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-stellar-crown-display-eng-1": {
+      "a": true,
+      "p": false
+    },
     "pokemon-gem-pack-vol-7-display-s-chn-vorbestellung-release-21-11-26": {
       "a": true,
       "p": false
@@ -4839,7 +4847,7 @@
       "p": false
     },
     "pokemon-vivid-voltage-display-eng": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-paldea-evolved-booster-eng": {
@@ -4891,7 +4899,7 @@
       "p": false
     },
     "pokemon-ultra-booster-bundle-sword-shield-era-eng-1": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-ultra-booster-bundle-scarlet-violet-era-eng": {
@@ -4955,7 +4963,7 @@
       "p": false
     },
     "pokemon-journey-together-display-eng": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-paradox-rift-display-eng": {
@@ -6387,7 +6395,7 @@
       "p": false
     },
     "pokemon-30-jahre-ordner-kollektion-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-figuren-kollektion-mewtu-de": {
