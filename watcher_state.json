@@ -233,7 +233,7 @@
       "p": false
     },
     "pokemon-center-special-box-set-hiroshima-jpn": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-sv2a-151-20er-display-japanisch": {
@@ -1275,26 +1275,6 @@
     "pokemon-drachenwandel-top-trainer-box-segv-deutsch": {
       "a": false,
       "p": false
-    },
-    "pokemon-scarlet-violet-journey-together-enhanced-booster-box-en": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-verborgenes-potenzial-rotom-v-tin-box-deutsch": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-journey-together-booster-display-en": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-151-blooming-waters-premium-collection-box-en": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-miraidon-top-trainer-box-deutsch": {
-      "a": false,
-      "p": false
     }
   },
   "TradingToys::ALL": {
@@ -1709,7 +1689,7 @@
       "p": false
     },
     "pokemon-delta-herrschaft-top-trainer-box-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-2-pack-blister-de": {
@@ -4566,6 +4546,10 @@
     }
   },
   "FantasiaCards::ALL": {
+    "pokemon-gem-pack-booster-bundle-7x-booster-s-chn-1": {
+      "a": true,
+      "p": false
+    },
     "pokemon-fusionsangriff-booster-de": {
       "a": true,
       "p": false
@@ -4611,7 +4595,7 @@
       "p": false
     },
     "pokemon-delta-reign-booster-bundle-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-scarlet-violet-151-booster-eng": {
@@ -4619,10 +4603,6 @@
       "p": false
     },
     "pokemon-paradox-rift-display-de": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-gem-pack-booster-bundle-7x-booster-s-chn": {
       "a": true,
       "p": false
     },
@@ -4927,7 +4907,7 @@
       "p": false
     },
     "pokemon-30-jahre-booster-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-csv9-stellar-crystal-slim-booster-s-chn": {
@@ -7433,7 +7413,7 @@
   },
   "TCGStore.se::ALL": {
     "pokemon-mega-evolution-delta-reign-booster-bundle": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-30th-celebration-mewtwo-figure-collection": {
