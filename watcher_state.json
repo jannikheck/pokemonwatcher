@@ -353,7 +353,7 @@
       "p": false
     },
     "pokemon-ewige-rivalen-wachsendes-chaos-2-pack-blister-deutsch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-primordial-arts-torrent-cs3bc-jumbo-display-chinesisch": {
@@ -1697,7 +1697,7 @@
       "p": false
     },
     "pokemon-30-jahre-mini-tin-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30-jahre-tech-sticker-kollektion-de": {
@@ -1857,7 +1857,7 @@
       "p": false
     },
     "pokemon-mega-krafte-tin-boxmega-zeraora-ex-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-mega-krafte-tin-box-mega-darkrai-ex-de": {
@@ -7024,6 +7024,18 @@
     }
   },
   "Otakura::ALL": {
+    "30th-celebration-ditto-premium-collection-pokemon-tcg-eng": {
+      "a": false,
+      "p": false
+    },
+    "30th-celebration-figure-collection-mew-pokemon-tcg-eng": {
+      "a": true,
+      "p": false
+    },
+    "30th-celebration-figure-collection-mewtwo-pokemon-tcg-eng": {
+      "a": true,
+      "p": false
+    },
     "megaevoluzione-colpi-danzanti-bustina-paper-sleeve-ita": {
       "a": true,
       "p": false
