@@ -1656,6 +1656,10 @@
     }
   },
   "CrispyCards::ALL": {
+    "pokemon-delta-reign-booster-bundle-eng": {
+      "a": true,
+      "p": false
+    },
     "yu-gi-oh-special-booster-glorious-victors-display-24-boosters-eng": {
       "a": true,
       "p": false
@@ -11497,7 +11501,7 @@
       "p": false
     },
     "pokemon-prismatic-evolutions-super-premium-collection": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-prismatic-evolutions-mini-tin-display": {
