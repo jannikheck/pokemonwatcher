@@ -301,7 +301,7 @@
       "p": false
     },
     "pokemon-aura-seeker-m7-booster-display-japanisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-mega-evolution-pitch-black-booster-display-englisch": {
@@ -1233,7 +1233,7 @@
       "p": false
     },
     "pokemon-30-jahre-ultra-premium-kollektion-tag-deutsch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-prismatische-entwicklungen-prem-figuren-kollektion-deutsch": {
@@ -2857,7 +2857,7 @@
       "p": false
     },
     "pokemon-crown-zenith-elite-trainer-box-eng": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-glanzendes-schicksal-pikachu-v-kollektion-de": {
@@ -2865,7 +2865,7 @@
       "p": false
     },
     "pokemon-charizard-ultra-premium-collection-eng": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-flammende-finsternis-top-trainer-box-de": {
@@ -3001,7 +3001,7 @@
       "p": false
     },
     "pokemon-vivid-voltage-elite-trainer-box-eng": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-gewalten-der-zeit-top-trainer-box-de": {
@@ -7333,7 +7333,7 @@
       "p": false
     },
     "pokemon-day-2026-collection-it": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-day-2026-collection-eng": {
