@@ -1,5 +1,9 @@
 {
   "TCGViert::ALL": {
+    "pokemon-tcg-lost-origin-swsh11-3er-blister-en": {
+      "a": false,
+      "p": false
+    },
     "pokemon-tcg-poster-kollektion-30-jahre-de-random-limit-1-person-preorder-16-09-2026-beschreibung-lesen": {
       "a": true,
       "p": false
@@ -5745,7 +5749,7 @@
   },
   "YONKO TCG::ALL": {
     "de-pokemon-kampfdecks-30-jahre-psiana-ex-nachtara-ex": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "de-pokemon-premium-kollektion-ditto-30-jahre": {
@@ -7481,7 +7485,7 @@
       "p": false
     },
     "pokemon-mega-aura-seeker-booster-box-jpn": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-mega-evolution-delta-reign-booster-box": {
