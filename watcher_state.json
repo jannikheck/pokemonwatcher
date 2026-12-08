@@ -1,15 +1,31 @@
 {
   "TCGViert::ALL": {
-    "pokemon-tcg-lost-origin-swsh11-3er-blister-en": {
+    "pokemon-tcg-greninja-sylveon-ex-4er-tin-30th-celebration-en-random-limit-2-person-preorder-16-09-2026-beschreibung-lesen": {
+      "a": true,
+      "p": true
+    },
+    "pokemon-tcg-mega-evolution-delta-reign-me06-elite-trainer-box-en-preorder-06-11-26-limit-1-kunde-beschreibung-beachten": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-tcg-first-partner-illustration-collection-booster-collection-vol-3-en": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-tcg-first-partner-illustration-collection-2-booster-collection-en-limit-1-person": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-tcg-erste-partner-kollektion-serie-2-booster-kollektion-de-limit-1-person": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-tcg-salamence-ex-reshiram-ex-premium-collection-en-limit-1-kunde": {
       "a": false,
       "p": false
     },
     "pokemon-tcg-poster-kollektion-30-jahre-de-random-limit-1-person-preorder-16-09-2026-beschreibung-lesen": {
       "a": true,
-      "p": false
-    },
-    "pokemon-tcg-quajutsu-feelinareex-4er-tin-30-jahre-de-random-limit-2-person-preorder-16-09-2026-beschreibung-lesen": {
-      "a": false,
       "p": false
     },
     "pokemon-tcg-booster-bundle-30-jahre-de-random-limit-1-person-preorder-02-10-2026-beschreibung-lesen": {
@@ -49,10 +65,6 @@
       "p": false
     },
     "pokemon-tcg-erhabene-helden-me2-5-mega-premium-poster-kollektion-de-random-preorder-20-03-2026-limit-2-person": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-mega-entwicklungen-delta-herrschaft-me06-36er-display-de-vvk-06-11-26-limit-1-kunde-beschreibung-beachten": {
       "a": false,
       "p": false
     },
@@ -200,6 +212,14 @@
     }
   },
   "CardCosmos::ALL": {
+    "pokemon-paradoxrift-reisegefahrten-2-pack-blister-deutsch": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-sturmische-funken-wachsendes-chaos-2-pack-blister-deutsch": {
+      "a": false,
+      "p": false
+    },
     "pokemon-karmesin-purpur-maskerade-im-zwielicht-booster-bundle-deutsch": {
       "a": true,
       "p": false
@@ -305,7 +325,7 @@
       "p": false
     },
     "pokemon-aura-seeker-m7-booster-display-japanisch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-mega-evolution-pitch-black-booster-display-englisch": {
@@ -333,7 +353,7 @@
       "p": false
     },
     "pokemon-30th-anniversary-celebration-booster-display-traditional-chinese-traditionelles-chinesisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-scarlet-violet-black-bolt-booster-bundle-englisch": {
@@ -401,7 +421,7 @@
       "p": false
     },
     "pokemon-mega-inferno-x-display-japanisch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-collect-151-first-partner-glumanda-display-set-chinesisch": {
@@ -449,7 +469,7 @@
       "p": false
     },
     "pokemon-mega-entwicklung-booster-display-deutsch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-scarlet-violet-paldea-evolved-varoom-3-pack-blister-englisch": {
@@ -705,7 +725,7 @@
       "p": false
     },
     "pokemon-mega-entwicklung-wachsendes-chaos-bundle-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-mega-entwicklung-wachsendes-chaos-top-trainer-box-deutsch": {
@@ -1141,7 +1161,7 @@
       "p": false
     },
     "pokemon-30th-celebration-gift-box-espeon-ex-umbreon-ex-chinesisch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-infernape-v-showcase-collection-englisch": {
@@ -1273,10 +1293,6 @@
       "p": false
     },
     "pokemon-scarlet-violet-journey-together-elite-trainer-box-en": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-drachenwandel-top-trainer-box-segv-deutsch": {
       "a": false,
       "p": false
     }
@@ -3805,7 +3821,7 @@
       "p": false
     },
     "pokemon-temporal-forces-3-pack-blister-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-bloodmoon-ursaluna-ex-box-eng": {
@@ -4195,7 +4211,7 @@
       "p": false
     },
     "pokemon-ewige-rivalen-display-deutsche-version-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-151-premium-collection-englisch": {
@@ -4599,7 +4615,7 @@
       "p": false
     },
     "pokemon-delta-reign-elite-trainer-box-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-delta-reign-booster-bundle-eng": {
@@ -4682,14 +4698,6 @@
       "a": true,
       "p": false
     },
-    "pokemon-30-jahre-feelinara-ex-tin-box-de": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-30-jahre-quajutsu-ex-tin-box-de": {
-      "a": true,
-      "p": false
-    },
     "pokemon-german-booster-bundle-ewige-rivalen-reisegefahrten-mega-entwicklung-de": {
       "a": true,
       "p": false
@@ -4727,7 +4735,7 @@
       "p": false
     },
     "pokemon-30th-celebration-booster-eng-1": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-gem-pack-vol-4-display-s-chn": {
@@ -4775,7 +4783,7 @@
       "p": false
     },
     "pokemon-30th-celebration-display-s-chn-vorbestellung-release-ende-september-2026": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-weisse-flammen-ordner-kollektion-de": {
@@ -4915,7 +4923,7 @@
       "p": false
     },
     "pokemon-30-jahre-booster-eng": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-csv9-stellar-crystal-slim-booster-s-chn": {
@@ -7073,7 +7081,7 @@
       "p": false
     },
     "30th-celebration-figure-collection-mewtwo-pokemon-tcg-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "megaevoluzione-colpi-danzanti-bustina-paper-sleeve-ita": {
@@ -7093,7 +7101,7 @@
       "p": false
     },
     "bundle-dominio-delta-set-allenatore-fuoriclasse-bundle-6-buste-30-anniversario-ita": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-bundle-6-buste-ita": {
@@ -7201,7 +7209,7 @@
       "p": false
     },
     "pokemon-30th-poster-collection-ita": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "bundle-2-tin-sylveon-ex-greninja-ex-30-anniversario-pokemon-tcg-ita": {
@@ -7464,6 +7472,10 @@
     }
   },
   "TCGStore.se::ALL": {
+    "pokemon-mega-evolution-delta-reign-half-booster-box": {
+      "a": true,
+      "p": false
+    },
     "pokemon-mega-evolution-delta-reign-booster-bundle": {
       "a": false,
       "p": false
@@ -7489,7 +7501,7 @@
       "p": false
     },
     "pokemon-mega-evolution-delta-reign-booster-box": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-tcg-30th-celebration-booster-box-kor": {
@@ -8125,7 +8137,7 @@
       "p": false
     },
     "pokemon-mega-evolution-phantasmal-flames-elite-trainer-box": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-mega-lucario-ex-figure-collection": {
