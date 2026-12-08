@@ -1,5 +1,13 @@
 {
   "TCGViert::ALL": {
+    "pokemon-tcg-mega-entwicklungen-delta-herrschaft-me06-3-pack-blister-de-limit-3-person": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-tcg-mega-evolution-delta-reign-me06-3-pack-blister-en-limit-max-2-person": {
+      "a": true,
+      "p": false
+    },
     "pokemon-tcg-greninja-sylveon-ex-4er-tin-30th-celebration-en-random-limit-2-person-preorder-16-09-2026-beschreibung-lesen": {
       "a": true,
       "p": true
@@ -25,10 +33,6 @@
       "p": false
     },
     "preis-pokemon-tcg-prismatic-evolutions-sv8-5-elite-trainer-box-en-limit-2-kunde-preorder-mitte-mai": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-tcg-mega-entwicklungen-delta-herrschaft-me06-top-trainer-box-de-vvk-06-11-26-limit-1-kunde-beschreibung-beachten": {
       "a": true,
       "p": false
     },
@@ -321,7 +325,7 @@
       "p": false
     },
     "pokemon-30th-anniversary-collection-20er-display-japanisch-16-pocket-zip-premium-leather-binder-pink": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30th-anniversary-celebration-booster-pack-tchn": {
@@ -1237,7 +1241,7 @@
       "p": false
     },
     "pokemon-30-jahre-ultra-premium-kollektion-tag-deutsch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-prismatische-entwicklungen-prem-figuren-kollektion-deutsch": {
@@ -4190,10 +4194,6 @@
       "a": true,
       "p": false
     },
-    "pokemon-ewige-rivalen-display-deutsche-version-de": {
-      "a": false,
-      "p": false
-    },
     "pokemon-151-premium-collection-englisch": {
       "a": true,
       "p": false
@@ -4562,7 +4562,7 @@
       "a": true,
       "p": false
     },
-    "pokemon-gem-pack-vol-7-display-s-chn-vorbestellung-release-21-11-26": {
+    "pokemon-gem-pack-vol-7-display-s-chn": {
       "a": true,
       "p": false
     },
@@ -4742,7 +4742,7 @@
       "a": true,
       "p": false
     },
-    "pokemon-30th-celebration-card-display-set-sylveon-ex-s-chn-vorbestellung-release-ende-september-2026-kopie": {
+    "pokemon-30th-celebration-card-display-set-sylveon-ex-s-chn": {
       "a": true,
       "p": false
     },
@@ -4750,15 +4750,15 @@
       "a": true,
       "p": false
     },
-    "pokemon-30th-celebration-coin-set-s-chn-vorbestellung-versand-ende-september-2026-kopie": {
+    "pokemon-30th-celebration-coin-set-s-chn": {
       "a": true,
       "p": false
     },
-    "pokemon-30th-celebration-booster-s-chn-vorbestellung-release-ende-september-2026": {
+    "pokemon-30th-celebration-booster-s-chn": {
       "a": false,
       "p": false
     },
-    "pokemon-30th-celebration-display-s-chn-vorbestellung-release-ende-september-2026": {
+    "pokemon-30th-celebration-display-s-chn": {
       "a": true,
       "p": false
     },
@@ -4854,7 +4854,7 @@
       "a": true,
       "p": false
     },
-    "pokemon-evolutions-booster-eng-kopie": {
+    "pokemon-evolutions-booster-eng": {
       "a": false,
       "p": false
     },
@@ -5741,7 +5741,7 @@
       "p": false
     },
     "de-pokemon-blister-myrapla-duflor-giflor-2-pack": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "de-pokemon-poster-kollektion-30-jahre-mbe4": {
@@ -6415,7 +6415,7 @@
       "p": false
     },
     "pokemon-delta-herrschaft-3-pack-blister-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-delta-herrschaft-booster-bundle-de": {
@@ -7021,18 +7021,6 @@
       "p": false
     },
     "pokemon-30th-celebration-ditto-premium-collection-acrylic-display-card-frame": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-scarlet-violet-temporal-forces-elite-trainer-box-walking-wake-empty": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-mega-evolution-base-set-elite-trainer-box-lucario-empty": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-graded-masters-mystery-box": {
       "a": true,
       "p": false
     }
@@ -8517,7 +8505,7 @@
       "p": false
     },
     "pokemon-tcg-victini-ex-battle-deck": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-tinkaton-ex-battle-deck": {
@@ -11509,7 +11497,7 @@
       "p": false
     },
     "pokemon-prismatic-evolutions-elite-trainer-box": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-prismatic-evolutions-booster-bundle": {
@@ -11565,7 +11553,7 @@
       "p": false
     },
     "pokemon-2-pack-pin-blister-jirachi-celebi": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-ancient-roar-booster-box-kr": {
@@ -11661,7 +11649,7 @@
       "p": false
     },
     "pokemon-charizard-ex-special-collection": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-charizard-ultra-premium-collection-box": {
