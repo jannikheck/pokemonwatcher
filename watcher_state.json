@@ -9,7 +9,7 @@
       "p": false
     },
     "pokemon-tcg-greninja-sylveon-ex-4er-tin-30th-celebration-en-random-limit-2-person-preorder-16-09-2026-beschreibung-lesen": {
-      "a": true,
+      "a": false,
       "p": true
     },
     "pokemon-tcg-mega-evolution-delta-reign-me06-elite-trainer-box-en-preorder-06-11-26-limit-1-kunde-beschreibung-beachten": {
@@ -1229,7 +1229,7 @@
       "p": false
     },
     "pokemon-30-jahre-ultra-premium-kollektion-nacht-deutsch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-151c-collect-151-journey-booster-display-chinesisch": {
@@ -1753,11 +1753,11 @@
       "p": false
     },
     "pokemon-30-jahre-kollektion-feelinara-ex-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-kollektion-quajutsu-ex-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-poster-kollektion-de": {
@@ -3813,7 +3813,7 @@
       "p": false
     },
     "pokemon-slashing-legends-tins-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-black-bolt-sv10-5-elite-trainer-box-en": {
@@ -4550,6 +4550,10 @@
     }
   },
   "FantasiaCards::ALL": {
+    "pokemon-schwert-schild-booster-de": {
+      "a": true,
+      "p": false
+    },
     "pokemon-gem-pack-booster-bundle-7x-booster-s-chn-1": {
       "a": true,
       "p": false
@@ -5030,10 +5034,6 @@
       "a": true,
       "p": false
     },
-    "pokemon-schwert-schild-booster-de": {
-      "a": true,
-      "p": false
-    },
     "pokemon-booster-bundle-astral-radiance-shrouded-fable-scarlet-violet-eng": {
       "a": true,
       "p": false
@@ -5107,7 +5107,7 @@
       "p": false
     },
     "pokemon-verborgenes-schicksal-booster-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-obsidian-flammen-booster-deutsch": {
@@ -6395,11 +6395,11 @@
       "p": false
     },
     "pokemon-30-jahre-ditto-premium-kollektion-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30-jahre-ordner-kollektion-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30-jahre-figuren-kollektion-mewtu-de": {
@@ -6999,32 +6999,7 @@
       "p": false
     }
   },
-  "Total Cards::ALL": {
-    "pokemon-heroic-charge-tin-mega-rayquaza-ex": {
-      "a": false,
-      "p": true
-    },
-    "pokemon-heroic-charge-tin-eevee-ex": {
-      "a": false,
-      "p": true
-    },
-    "pokemon-heroic-charge-tin-pikachu-ex": {
-      "a": false,
-      "p": true
-    },
-    "pokemon-build-battle-stadium-random-used-empty-storage": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-30th-celebration-ditto-premium-collection-online-code-card": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-30th-celebration-ditto-premium-collection-acrylic-display-card-frame": {
-      "a": true,
-      "p": false
-    }
-  },
+  "Total Cards::ALL": {},
   "TCG Stadium::ALL": {
     "empty-pokemon-tcg-poke-ball-tin-styles-may-vary-no-cards": {
       "a": true,
@@ -9072,6 +9047,10 @@
     }
   },
   "Hobby Addicts::ALL": {
+    "pokemon-30th-celebrations-binder-collection": {
+      "a": false,
+      "p": false
+    },
     "pokemon-unova-poster-collection": {
       "a": false,
       "p": false
@@ -9419,7 +9398,7 @@
       "p": false
     },
     "pokemon-chaos-rising-3-pack-blister-charmeleon": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-chaos-rising-booster-box": {
@@ -11317,7 +11296,7 @@
       "p": false
     },
     "pokemon-black-bolt-elite-trainer-box": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-mega-latias-ex-box": {
@@ -11509,7 +11488,7 @@
       "p": false
     },
     "pokemon-prismatic-evolutions-poster-collection": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-prismatic-evolutions-super-premium-collection": {
