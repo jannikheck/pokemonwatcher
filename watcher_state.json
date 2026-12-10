@@ -4,10 +4,6 @@
       "a": true,
       "p": false
     },
-    "pokemon-tcg-mega-evolution-delta-reign-me06-3-pack-blister-en-limit-max-2-person": {
-      "a": true,
-      "p": false
-    },
     "pokemon-tcg-greninja-sylveon-ex-4er-tin-30th-celebration-en-random-limit-2-person-preorder-16-09-2026-beschreibung-lesen": {
       "a": false,
       "p": true
@@ -4918,10 +4914,6 @@
       "a": true,
       "p": false
     },
-    "pokemon-collect-151-surprises-slim-display-s-chn": {
-      "a": false,
-      "p": false
-    },
     "pokemon-twilight-masquerade-booster-eng-1": {
       "a": true,
       "p": false
@@ -7124,7 +7116,7 @@
       "p": false
     },
     "30th-celebration-binder-collection-pokemon-tcg-eng": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "30th-celebration-poster-collection-pokemon-tcg-eng": {
@@ -7740,7 +7732,7 @@
       "p": false
     },
     "pokemon-scarlet-violet-snow-hazard-booster-box": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-scarlet-violet-clay-burst-booster-box": {
@@ -7748,7 +7740,7 @@
       "p": false
     },
     "pokemon-scarlet-violet-scarlet-booster-box": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-scarlet-violet-violet-booster-box": {
@@ -7760,7 +7752,7 @@
       "p": false
     },
     "pokemon-sword-shield-paradigm-trigger-booster-box": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-scarlet-violet-ruler-of-the-black-flame-booster-box": {
@@ -7820,7 +7812,7 @@
       "p": false
     },
     "pokemon-scarlet-violet-white-flare-deluxe-booster-box-japansk": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-scarlet-violet-white-flare-booster-box-japansk": {
@@ -7868,7 +7860,7 @@
       "p": false
     },
     "pokemon-scarlet-violet-stellar-miracle-booster-box-japansk": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-sword-shield-lost-abyss-booster-box-japansk": {
@@ -7908,7 +7900,7 @@
       "p": false
     },
     "pokemon-tcg-mega-moonlit-tin-mega-gengar-ex": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-mega-evolution-ascended-heroes-first-partner-deluxe-pin-collection": {
@@ -8041,650 +8033,6 @@
     },
     "pokemon-scarlet-violet-8-5-prismatic-evolutions-accessory-pouch": {
       "a": true,
-      "p": false
-    },
-    "pokemon-scarlet-violet-8-5-prismatic-evolutions-premium-figure-collection-1": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-tcg-poke-ball-tin-2025": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-collectors-chest-fall-2025": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-kanto-friends-mini-tin": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-mega-charizard-x-ex-ultra-premium-collection": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-scarlet-violet-10-destined-rivals-ultra-pro-9-pocket-binder": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-sword-shield-7-evolving-skies-booster-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-8-5-prismatic-evolutions-lucario-ex-tyranitar-ex-premium-collection": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-mega-evolution-phantasmal-flames-elite-trainer-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-mega-lucario-ex-figure-collection": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-mega-evolution-phantasmal-flames-premium-checklane-blister-pack-blaziken": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-mega-evolution-phantasmal-flames-premium-checklane-blister-pack-hydrapple": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-mega-venusaur-ex-premium-collection": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-mega-heroes-mini-tin": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-mega-evolution-elite-trainer-box-gardevoir": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-tcg-mega-evolution-elite-trainer-box-lucario": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-8-5-prismatic-evolutions-surprise-box-collection": {
-      "a": true,
-      "p": false
-    },
-    "the-acrylic-box-akrylskydd-for-pokemon-elite-trainer-box": {
-      "a": true,
-      "p": false
-    },
-    "the-acrylic-box-akrylskydd-for-pokemon-booster-box-6mm": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-sword-shield-champions-path-elite-trainer-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-sword-shield-7-evolving-skies-build-battle-stadium-box": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-tcg-holiday-calendar-adventskalender-2025": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-team-rocket-ex-tin-1": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-10-5-black-bolt-booster-bundle": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-scarlet-violet-10-5-white-flare-booster-bundle": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-tcg-trick-or-trade-booster-bundle-2023": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-evolving-powers-premium-collection-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-10-5-white-flare-tech-sticker-collection": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-scarlet-violet-10-5-black-bolt-tech-sticker-collection": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-scarlet-violet-10-5-white-flare-elite-trainer-box": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-scarlet-violet-10-5-black-bolt-elite-trainer-box": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-scarlet-violet-10-5-black-bolt-white-flare-victini-illustration-collection": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-tcg-single-strike-urshifu-vmax-premium-collection-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-4-paradox-rift-checklane-blister-pack-pineco": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-4-paradox-rift-checklane-blister-pack-sinistea": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-4-paradox-rift-premium-checklane-blister-pack-hydreigon": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-4-paradox-rift-premium-checklane-blister-pack-tinkaton": {
-      "a": false,
-      "p": false
-    },
-    "ultra-pro-pokemon-tinkaton-deck-protector-sleeves-65st": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-scarlet-violet-10-5-black-bolt-white-flare-mini-tin": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-10-5-white-flare-binder-collection": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-10-5-black-bolt-binder-collection": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-10-5-black-bolt-white-flare-unova-poster-collection": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-tcg-lillie-premium-tournament-collection": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-sword-shield-7-evolving-skies-premium-checklane-blister-pack-emboar": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-sword-shield-7-evolving-skies-premium-checklane-blister-pack-luxray": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-10-destined-rivals-booster-pack": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-tcg-charizard-ex-special-collection": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-slashing-legends-tin-zacian-ex": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-slashing-legends-tin-koraidon-ex": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-10-destined-rivals-4-pocket-portfolio-ultra-pro": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-tcg-cynthias-garchomp-ex-premium-collection": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-8-5-prismatic-evolutions-booster-bundle": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-scarlet-violet-8-5-prismatic-evolutions-mini-tin": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-center-japan-connecting-worlds-secret-stairs-card-sleeves-64st": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-armarouge-ex-premium-collection-sleeves-65st": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-ionos-bellibolt-ex-premium-collection-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-portfolio-pack-bundle": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-2-paldea-evolved-checklane-blister-pack-growlithe": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-9-journey-together-3-pack-blister-scrafty": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-9-journey-together-3-pack-blister-yanmega": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-9-journey-together-checklane-blister-pack-yanma": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-9-journey-together-premium-checklane-blister-pack-rhyperior": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-9-journey-together-checklane-blister-pack-scraggy": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-9-journey-together-elite-trainer-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-9-journey-together-premium-checklane-blister-pack-klinklang": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-vibrant-paldea-mini-tin": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-azure-legends-tin-xerneas-ex": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-azure-legends-tin-kyogre-ex": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-azure-legends-tin-dialga-ex": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-5-temporal-forces-3-pack-blister-cyclizar": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-5-temporal-forces-3-pack-blister-cleffa": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-back-to-school-eraser-blister-gengar": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-back-to-school-eraser-blister-bellibolt": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-knock-out-collection-boltund-eiscue-galarian-sirfetchd": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-knock-out-collection-toxtricity-duraludon-sandaconda": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-ogerpon-ex-premium-collection-box": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-tcg-stacking-tin-2025": {
-      "a": false,
-      "p": false
-    },
-    "ultra-pro-pokemon-tinkaton-9-pocket-pro-binder": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-ultra-pro-deck-box-tinkaton": {
-      "a": true,
-      "p": false
-    },
-    "ultra-pro-pokemon-tinkaton-3-ring-album": {
-      "a": false,
-      "p": false
-    },
-    "ultra-pro-9-pocket-portfolio-pokemon-tinkaton": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-sword-shield-crown-zenith-pikachu-vmax-premium-collection": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-tera-brawlers-premium-collection-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-3-obsidian-flames-build-battle-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-boltund-v-showcase-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-pokemon-go-pin-collection": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-stacking-tin-2022": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-stacking-tin-2024": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-pokemon-go-team-collection": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-sr-ssr-csr-bulk": {
-      "a": true,
-      "p": false
-    },
-    "akrylhallare-till-pokemonkort-paldean-fates-premium-collection-kort-ingar-ej": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-tcg-poke-ball-tin-2024": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-pokemon-go-premium-collection-radiant-eevee": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-7-stellar-crown-3-pack-blister-tinkaton": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-7-stellar-crown-3-pack-blister-latias": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-palafin-ex-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-3-obsidian-flames-checklane-blister-pack-paldean-wooper": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-3-obsidian-flames-checklane-blister-pack-pawmi": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-2-paldea-evolved-premium-checklane-blister-pack-pawmot": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-collectors-chest-fall-2024-pikachu": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-sword-shield-11-lost-origin-pokemon-center-elite-trainer-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-8-5-prismatic-evolutions-tech-sticker-collection-box": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-scarlet-violet-8-5-prismatic-evolutions-binder-collection-box": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-scarlet-violet-8-5-prismatic-evolutions-poster-collection-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-8-5-prismatic-evolutions-elite-trainer-box": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-sword-shield-11-lost-origin-build-battle-deck": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-ar-chr-bulk": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-rr-rrr-bulk": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-sword-shield-9-brilliant-stars-booster-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-victini-ex-battle-deck": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-tinkaton-ex-battle-deck": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-paradox-destinies-tin-raging-bolt": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-paradox-destinies-tin-iron-crown": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-paradox-destinies-tin-iron-boulder": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-paradox-destinies-tin-gouging-fire-ex": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-sword-shield-12-silver-tempest-build-battle-deck": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-sword-shield-10-astral-radiance-build-battle-deck": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-crown-zenith-tin-tom": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-v-battle-deck-bundle-corviknight-vs-lycanroc": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-6-twilight-masquerade-3-pack-blister-snorlax": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-6-twilight-masquerade-3-pack-blister-revavroom": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-trick-or-trade-booster-bundle-2024": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-terapagos-ex-ultra-premium-collection": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-paldea-evolved-build-battle-stadium-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-back-to-school-eraser-blister-smoliv": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-back-to-school-eraser-blister-lechonk": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-charizard-ex-super-premium-collection": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-darkrai-vstar-premium-collection-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-sword-shield-12-silver-tempest-3-pack-blister-togetic": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-sword-shield-12-silver-tempest-3-pack-blister-manaphy": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-surging-sparks-3-pack-blister-quagsire": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-surging-sparks-3-pack-blister-zapdos": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-surging-sparks-elite-trainer-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-surging-sparks-booster-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-holiday-calendar-adventskalender-2024": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-armarouge-ex-premium-collection-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-3-pack-blister-dondozo": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-3-pack-blister-arcanine": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-sword-shield-9-brilliant-stars-pokemon-center-elite-trainer-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-crown-zenith-unown-v-lugia-v-special-collection-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-lost-origin-forvaringslada-tom-elite-trainer-box-4st-card-dividers": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-lost-origin-giratina-sleeves-65st": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-7-stellar-crown-elite-trainer-box": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-scarlet-violet-7-stellar-crown-booster-box": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-tcg-origin-forme-palkia-vstar-premium-collection-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-origin-forme-dialga-vstar-premium-collection-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-4-paradox-rift-3-pack-blister-arctibax": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-4-paradox-rift-3-pack-blister-cetitan": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-sword-shield-10-astral-radiance-build-battle-stadium-box": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-sword-shield-4-vivid-voltage-booster-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-sword-shield-10-astral-radiance-booster-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-6-5-shrouded-fable-kingdra-ex-special-illustration-collection": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-6-5-shrouded-fable-kingambit-illustration-collection": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-6-5-shrouded-fable-greninja-ex-special-illustration-collection": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-6-5-shrouded-fable-3-pack-blister-pecharunt": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-6-5-shrouded-fable-mini-tin": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-4-5-paldean-fates-mini-tin": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-2-paldea-evolved-3-pack-blister-varoom": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-2-paldea-evolved-3-pack-blister-tinkatink": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-boltund-v-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-sword-shield-11-lost-origin-3-pack-blister-weavile": {
-      "a": false,
       "p": false
     }
   },
@@ -11332,7 +10680,7 @@
       "p": false
     },
     "pokemon-eevee-evolutions-tin-2021-1-pc-random-art": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-celebration-mini-tin-1-pc": {
@@ -11628,11 +10976,11 @@
       "p": false
     },
     "pokemon-charizard-ex-special-collection": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-charizard-ultra-premium-collection-box": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-charizard-ex-super-premium-collection": {
