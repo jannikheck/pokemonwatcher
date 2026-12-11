@@ -37,7 +37,7 @@
       "p": false
     },
     "pokemon-tcg-mega-evolution-pitch-black-me05-elite-trainer-box-en-preorder-17-07-26-limit-1-kunde": {
-      "a": true,
+      "a": false,
       "p": true
     },
     "pokemon-tcg-erste-partner-illustration-booster-kollektion-vol-3-de-limit-1-person": {
@@ -131,7 +131,7 @@
       "p": true
     },
     "pokemon-mega-entwicklung-wachsendes-chaos-3-pack-blister-deutsch-jetzt-vorbestellen": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-mega-entwicklung-wachsendes-chaos-booster-bundle-deutsch-jetzt-vorbestellen": {
@@ -192,6 +192,22 @@
     }
   },
   "CardCosmos::ALL": {
+    "pokemon-abyss-eye-30er-display-noshrink-japanisch": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-megaentwicklung-optimale-ordnung-booster-pack-deutsch": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-30th-celebration-booster-bundle-englisch": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-aura-seeker-m7-booster-display-ohne-folie-japanisch": {
+      "a": false,
+      "p": false
+    },
     "pokemon-paradoxrift-reisegefahrten-2-pack-blister-deutsch": {
       "a": false,
       "p": false
@@ -321,7 +337,7 @@
       "p": false
     },
     "pokemon-30th-anniversary-collection-20er-display-japanisch-16-pocket-zip-premium-leather-binder-pink": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-anniversary-celebration-booster-pack-tchn": {
@@ -329,11 +345,11 @@
       "p": false
     },
     "pokemon-30th-anniversary-collection-20er-display-ohne-folie-japanisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-anniversary-celebration-booster-display-traditional-chinese-traditionelles-chinesisch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-scarlet-violet-black-bolt-booster-bundle-englisch": {
@@ -1271,10 +1287,6 @@
     "pokemon-infernape-v-kollektion-englisch": {
       "a": false,
       "p": false
-    },
-    "pokemon-scarlet-violet-journey-together-elite-trainer-box-en": {
-      "a": false,
-      "p": false
     }
   },
   "TradingToys::ALL": {
@@ -1435,7 +1447,7 @@
       "p": false
     },
     "pokemon-sammelkartenspiel-mini-tin-box-mega-helden-mega-latias-1-sticker-1-bildkarte-2-boosterpacks": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-sammelkartenspiel-ultra-premium-kollektion-mega-glurak-x-ex-2-holografische-promokarten-18-boosterpacks-premium-zubehor": {
@@ -1769,7 +1781,7 @@
       "p": false
     },
     "pokemon-30-jahre-nacht-feelinara-ex-tin-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-wachsendes-chaos-booster-bundle-de": {
@@ -4691,7 +4703,7 @@
       "p": false
     },
     "pokemon-30th-celebration-booster-eng-1": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-gem-pack-vol-4-display-s-chn": {
@@ -6346,6 +6358,30 @@
     }
   },
   "Cardcorner::ALL": {
+    "pokemon-30th-celebration-ditto-premium-collection-en": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30th-celebration-figure-collection-mewtwo-en": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30th-celebration-figure-collection-mew-en": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30th-celebration-ultra-premium-collection-night-en": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30th-celebration-ultra-premium-collection-day-en": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30th-celebration-binder-collection-en": {
+      "a": true,
+      "p": false
+    },
     "pokemon-30-jahre-ultra-premium-kollektion-nacht-de": {
       "a": false,
       "p": false
@@ -7310,15 +7346,15 @@
   },
   "TCG Collection::ALL": {
     "mini-lata-caos-creciente-esp": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "caja-de-entrenador-elite-caos-creciente-esp": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "protector-acrilico-cajas-de-sobres-pokemon": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-lata-mega-charizard": {
@@ -7378,7 +7414,7 @@
       "p": false
     },
     "mystery-box": {
-      "a": true,
+      "a": false,
       "p": false
     }
   },
@@ -7416,7 +7452,7 @@
       "p": false
     },
     "pokemon-mega-evolution-delta-reign-booster-box": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-30th-celebration-booster-box-kor": {
@@ -8673,6 +8709,10 @@
     }
   },
   "PKMWinkel::ALL": {
+    "pokemon-delta-reign-half-booster-box": {
+      "a": true,
+      "p": false
+    },
     "pokemon-delta-reign-elite-trainer-box": {
       "a": true,
       "p": false
@@ -8706,7 +8746,7 @@
       "p": false
     },
     "pokemon-tcg-pitch-black-booster-box": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-tcg-pitch-black-3-pack-booster-blister-binacle": {
@@ -10952,7 +10992,7 @@
       "p": false
     },
     "pokemon-charizard-ex-special-collection": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-charizard-ultra-premium-collection-box": {
