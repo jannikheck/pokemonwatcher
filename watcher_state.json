@@ -4178,18 +4178,6 @@
     }
   },
   "Pokitrio::ALL": {
-    "pokemon-30-jahre-poster-kollektion-deutsch": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-30-jahre-feelinara-ex-kollektion-deutsch-deutsch": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-30-jahre-quajutsu-ex-kollektion-deutsch": {
-      "a": true,
-      "p": false
-    },
     "pokemon-151-premium-collection-englisch": {
       "a": true,
       "p": false
@@ -4535,14 +4523,6 @@
     "pokemon-rising-rivals-cutting-edge-theme-deck": {
       "a": false,
       "p": false
-    },
-    "pokemon-next-destinies-voltage-vortex-theme-deck": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-next-destinies-explosive-edge-theme-deck": {
-      "a": false,
-      "p": false
     }
   },
   "FantasiaCards::ALL": {
@@ -4599,7 +4579,7 @@
       "p": false
     },
     "pokemon-scarlet-violet-151-booster-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-paradox-rift-display-de": {
@@ -5155,7 +5135,7 @@
       "p": false
     },
     "pokemon-mega-entwicklung-booster-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-gem-pack-vol-3-booster-s-chn": {
@@ -5729,7 +5709,7 @@
       "p": false
     },
     "de-pokemon-premium-kollektion-ditto-30-jahre": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "de-pokemon-blister-myrapla-duflor-giflor-2-pack": {
@@ -6387,7 +6367,7 @@
       "p": false
     },
     "pokemon-30-jahre-ditto-premium-kollektion-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-ordner-kollektion-de": {
@@ -7330,15 +7310,15 @@
   },
   "TCG Collection::ALL": {
     "mini-lata-caos-creciente-esp": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "caja-de-entrenador-elite-caos-creciente-esp": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "protector-acrilico-cajas-de-sobres-pokemon": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-lata-mega-charizard": {
@@ -7398,11 +7378,15 @@
       "p": false
     },
     "mystery-box": {
-      "a": false,
+      "a": true,
       "p": false
     }
   },
   "TCGStore.se::ALL": {
+    "pokemon-tcg-first-partner-illustration-collection-series-3": {
+      "a": true,
+      "p": false
+    },
     "pokemon-mega-evolution-delta-reign-half-booster-box": {
       "a": true,
       "p": false
@@ -7656,7 +7640,7 @@
       "p": false
     },
     "pokemon-scarlet-violet-raging-surf-booster-box-koreansk": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-sword-shield-vstar-universe-booster-box-koreansk": {
@@ -8025,14 +8009,6 @@
     },
     "pokemon-mega-evolution-ascended-heroes-tech-sticker-collection-charmander": {
       "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-151-booster-bundle": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-scarlet-violet-8-5-prismatic-evolutions-accessory-pouch": {
-      "a": true,
       "p": false
     }
   },
@@ -10644,7 +10620,7 @@
       "p": false
     },
     "pokemon-black-bolt-elite-trainer-box": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-mega-latias-ex-box": {
@@ -10680,7 +10656,7 @@
       "p": false
     },
     "pokemon-eevee-evolutions-tin-2021-1-pc-random-art": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30th-celebration-mini-tin-1-pc": {
@@ -10840,7 +10816,7 @@
       "p": false
     },
     "pokemon-prismatic-evolutions-super-premium-collection": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-prismatic-evolutions-mini-tin-display": {
@@ -10976,11 +10952,11 @@
       "p": false
     },
     "pokemon-charizard-ex-special-collection": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-charizard-ultra-premium-collection-box": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-charizard-ex-super-premium-collection": {
