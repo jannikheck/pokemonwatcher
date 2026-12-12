@@ -321,7 +321,7 @@
       "p": false
     },
     "pokemon-aura-seeker-m7-booster-display-japanisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-mega-evolution-pitch-black-booster-display-englisch": {
@@ -465,7 +465,7 @@
       "p": false
     },
     "pokemon-mega-entwicklung-booster-display-deutsch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-scarlet-violet-paldea-evolved-varoom-3-pack-blister-englisch": {
@@ -1241,7 +1241,7 @@
       "p": false
     },
     "pokemon-30-jahre-ultra-premium-kollektion-nacht-deutsch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-151c-collect-151-journey-booster-display-chinesisch": {
@@ -4582,10 +4582,6 @@
       "a": false,
       "p": false
     },
-    "pokemon-30-jahre-ditto-premium-kollektion-de": {
-      "a": false,
-      "p": false
-    },
     "pokemon-delta-reign-elite-trainer-box-eng": {
       "a": false,
       "p": false
@@ -6363,7 +6359,7 @@
       "p": false
     },
     "pokemon-30th-celebration-figure-collection-mewtwo-en": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-celebration-figure-collection-mew-en": {
@@ -6371,7 +6367,7 @@
       "p": false
     },
     "pokemon-30th-celebration-ultra-premium-collection-night-en": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-celebration-ultra-premium-collection-day-en": {
@@ -7010,7 +7006,7 @@
   "Total Cards::ALL": {},
   "TCG Stadium::ALL": {
     "empty-pokemon-tcg-poke-ball-tin-styles-may-vary-no-cards": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "empty-pokemon-tcg-tin-assorted-styles-no-cards-3-each": {
@@ -10696,7 +10692,7 @@
       "p": false
     },
     "pokemon-eevee-evolutions-tin-2021-1-pc-random-art": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-celebration-mini-tin-1-pc": {
