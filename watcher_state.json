@@ -4428,14 +4428,6 @@
       "a": true,
       "p": false
     },
-    "pokemon-paldea-evolved-case": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-case": {
-      "a": false,
-      "p": false
-    },
     "pokemon-scarlet-violet-display": {
       "a": true,
       "p": false
@@ -4513,26 +4505,6 @@
       "p": false
     },
     "pokemon-lost-origin-build-battle-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tin-box-flareon": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-151-collection-zapdos-ex-englisch": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-151-ultra-premium-collection-englisch": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-unleashed-steel-sentinel-theme-deck": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-rising-rivals-cutting-edge-theme-deck": {
       "a": false,
       "p": false
     }
@@ -5394,6 +5366,10 @@
     }
   },
   "Major Cards TCG::ALL": {
+    "erhabene-helden-30-jahre-ordner-bundle-de": {
+      "a": true,
+      "p": false
+    },
     "pokemon-30-jahre-kampfdeck-nachtara-ex-de": {
       "a": false,
       "p": false
@@ -6443,7 +6419,7 @@
       "p": false
     },
     "pokemon-30-jahre-mini-tin-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-booster-bundle-de": {
@@ -7011,6 +6987,10 @@
     }
   },
   "Otakura::ALL": {
+    "30th-celebration-elite-trainer-box-damaged-pokemon-tcg-eng": {
+      "a": false,
+      "p": false
+    },
     "30th-celebration-ditto-premium-collection-pokemon-tcg-eng": {
       "a": false,
       "p": false
@@ -8054,7 +8034,7 @@
       "p": false
     },
     "pokemon-pre-release-kit-delta-reign": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-delta-reign-premium-checklane-delphox": {
@@ -11094,7 +11074,7 @@
       "p": false
     },
     "pokemon-tcg-30th-celebration-elite-trainer-box": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-scarlet-violet-destined-rivals-elite-trainer-box": {
