@@ -131,7 +131,7 @@
       "p": true
     },
     "pokemon-mega-entwicklung-wachsendes-chaos-3-pack-blister-deutsch-jetzt-vorbestellen": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-mega-entwicklung-wachsendes-chaos-booster-bundle-deutsch-jetzt-vorbestellen": {
@@ -1761,11 +1761,11 @@
       "p": false
     },
     "pokemon-30-jahre-kollektion-feelinara-ex-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30-jahre-kollektion-quajutsu-ex-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30-jahre-poster-kollektion-de": {
@@ -1881,7 +1881,7 @@
       "p": false
     },
     "pokemon-mega-krafte-tin-box-130-mega-dragoran-ex-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-cynthias-garchomp-ex-premium-collection-eng": {
@@ -2017,7 +2017,7 @@
       "p": false
     },
     "pokemon-chaos-rising-display-eng": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-erste-partner-illustrations-kollektion-3-de": {
@@ -2137,7 +2137,7 @@
       "p": false
     },
     "pokemon-nebel-der-sagen-booster-bundle-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-chaos-rising-3-pack-blister-eng": {
@@ -2669,7 +2669,7 @@
       "p": false
     },
     "pokemon-mega-glurak-tin-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-lillie-premium-tournament-collection-eng": {
@@ -2837,7 +2837,7 @@
       "p": false
     },
     "pokemon-schwarze-blitze-weisse-flammen-mini-tin-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-mega-entwicklungen-3-pack-blister-de": {
@@ -3289,7 +3289,7 @@
       "p": false
     },
     "pokemon-mega-evolution-display": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-hisui-lektrobal-v-kollektion": {
@@ -3617,7 +3617,7 @@
       "p": false
     },
     "pokemon-brilliant-stars-build-battle-stadium-box-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-ewige-rivalen-kp10-top-trainer-box-de": {
@@ -4057,7 +4057,7 @@
       "p": true
     },
     "pokemon-kp8-5-prismatische-entwicklungen-tech-sticker-3-pack-blister-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-sv8-5-prismatic-evolutions-poster-collection-en": {
@@ -4699,7 +4699,7 @@
       "p": false
     },
     "pokemon-30th-celebration-booster-eng-1": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-gem-pack-vol-4-display-s-chn": {
@@ -4760,10 +4760,6 @@
     },
     "pokemon-weisse-flammen-booster-de-1": {
       "a": false,
-      "p": false
-    },
-    "pokemon-schwarze-blitze-booster-de": {
-      "a": true,
       "p": false
     },
     "pokemon-fatale-flammen-booster-de-1": {
@@ -5717,7 +5713,7 @@
       "p": false
     },
     "de-pokemon-premium-kollektion-ditto-30-jahre": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "de-pokemon-blister-myrapla-duflor-giflor-2-pack": {
@@ -6371,7 +6367,7 @@
       "p": false
     },
     "pokemon-30th-celebration-ultra-premium-collection-day-en": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-celebration-binder-collection-en": {
@@ -7564,7 +7560,7 @@
       "p": false
     },
     "pokemon-scarlet-violet-white-flare-booster-box-koreansk": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-scarlet-violet-black-bolt-booster-box-koreansk": {
@@ -8046,7 +8042,7 @@
   },
   "Templars Arena::ALL": {
     "pokemon-mid-mid-autumn-moon-festival-gift-box-2026": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "delta-reign-pokemon-bundle-english": {
