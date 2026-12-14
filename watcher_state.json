@@ -273,7 +273,7 @@
       "p": false
     },
     "pok-mon-30th-celebration-umbreon-ex-ultra-premium-collection-englisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-set-ditto-premium-kollektion-deutsch": {
@@ -1290,6 +1290,10 @@
     }
   },
   "TradingToys::ALL": {
+    "pokemon-booster-mega-entwicklung-fatale-flammen-2er-blister-2-packs-deutsch": {
+      "a": true,
+      "p": false
+    },
     "pokemon-pokeball-tin-box-2024-premierball-sammelkarten-tin-englisch-the-pokemon-company-weiss": {
       "a": true,
       "p": false
@@ -1668,6 +1672,50 @@
     }
   },
   "CrispyCards::ALL": {
+    "pokemon-30-jahre-mewtu-figuren-kollektion-de": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30-jahre-mew-figuren-kollektion-de": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30-jahre-nacht-quajutsu-ex-tin-eng": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30-jahre-nacht-feelinara-ex-tin-eng": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30-jahre-classic-collection-booster-de": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-mega-greninja-ex-premium-collection-eng": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-premium-turnier-kollektion-enigmara-de": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30-jahre-ditto-premium-kollektion-de": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30-jahre-ordner-kollektion-eng": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-paldea-friends-mini-tin-eng": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-ewige-rivalen-18er-display-de": {
+      "a": true,
+      "p": false
+    },
     "pokemon-delta-reign-booster-bundle-eng": {
       "a": false,
       "p": false
@@ -3061,7 +3109,7 @@
       "p": false
     },
     "pokemon-fatale-flammen-display-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-mega-lucario-figuren-kollektion-de": {
@@ -4308,10 +4356,6 @@
       "a": true,
       "p": false
     },
-    "pokemon-back-to-school-eraser-blister-lechonk-smoliv": {
-      "a": false,
-      "p": false
-    },
     "pokemon-tin-box-paradox-clash-walking-wake-ex-iron-leaves-ex": {
       "a": true,
       "p": false
@@ -4352,16 +4396,8 @@
       "a": true,
       "p": false
     },
-    "pokemon-shrouded-fable-mini-tin-display": {
-      "a": false,
-      "p": false
-    },
     "pokemon-paradox-rift-3-pack-blister-arctibax-cetitan": {
       "a": true,
-      "p": false
-    },
-    "pokemon-ultra-premium-collection-terapagos-ex": {
-      "a": false,
       "p": false
     },
     "pokemon-pokeball-tin-autumn-2024": {
@@ -4374,10 +4410,6 @@
     },
     "pokemon-shrouded-fable-3-pack-blister-pecharunt": {
       "a": true,
-      "p": false
-    },
-    "pokemon-pencil-tin-back-to-school-2023-englisch": {
-      "a": false,
       "p": false
     },
     "pokemon-collection-cyclizar-ex": {
@@ -4464,10 +4496,6 @@
       "a": true,
       "p": false
     },
-    "pokemon-prismatic-evolutions-binder-collection": {
-      "a": false,
-      "p": false
-    },
     "pokemon-league-battle-deck-shadow-rider-ice-rider-display": {
       "a": true,
       "p": false
@@ -4476,16 +4504,8 @@
       "a": true,
       "p": false
     },
-    "pokemon-astral-radiance-3er-blister-eevee-sylveon": {
-      "a": false,
-      "p": false
-    },
     "pokemon-paldeas-schicksale-tech-sticker-collection-case-12-blister": {
       "a": true,
-      "p": false
-    },
-    "pokemon-obsidian-flames-3-pack-blister-eevee-houndstone": {
-      "a": false,
       "p": false
     },
     "pokemon-paldean-fates-tech-sticker-collection-fidough-greavard-maschiff": {
@@ -4494,18 +4514,6 @@
     },
     "pokemon-tin-box-paldea-partners": {
       "a": true,
-      "p": false
-    },
-    "pokemon-tin-box-decidueye-v-samurott-v-typhlosion-v-case": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tin-box-decidueye-v-samurott-v-typhlosion-v": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-lost-origin-build-battle-box": {
-      "a": false,
       "p": false
     }
   },
@@ -4583,7 +4591,7 @@
       "p": false
     },
     "pokemon-delta-herrschaft-booster-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-gem-pack-vol-6-booster-s-chn": {
@@ -4615,7 +4623,7 @@
       "p": false
     },
     "pokemon-dschungel-light-booster-knnuddeluff-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-surging-sparks-booster-eng": {
@@ -5483,7 +5491,7 @@
       "p": false
     },
     "pokemon-30-jahre-top-trainer-box-deutsch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-celebration-elite-trainer-box-englisch": {
@@ -6335,7 +6343,7 @@
       "p": false
     },
     "pokemon-30th-celebration-figure-collection-mew-en": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-celebration-ultra-premium-collection-night-en": {
@@ -6977,6 +6985,10 @@
   },
   "Total Cards::ALL": {},
   "TCG Stadium::ALL": {
+    "pokemon-scarlet-and-violet-151-mini-tins-preorder": {
+      "a": true,
+      "p": true
+    },
     "empty-pokemon-tcg-poke-ball-tin-styles-may-vary-no-cards": {
       "a": false,
       "p": false
@@ -6987,6 +6999,10 @@
     }
   },
   "Otakura::ALL": {
+    "30th-celebration-mini-tin-display-10-mini-tin-pokemon-tcg-eng": {
+      "a": false,
+      "p": false
+    },
     "30th-celebration-elite-trainer-box-damaged-pokemon-tcg-eng": {
       "a": false,
       "p": false
@@ -7068,7 +7084,7 @@
       "p": false
     },
     "30th-celebration-booster-bundle-6-buste-pokemon-tcg-eng": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "bundle-completo-megaevoluzione-dominio-delta-ita": {
@@ -7880,7 +7896,7 @@
       "p": false
     },
     "pokemon-tcg-mega-greninja-ex-premium-collection": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-scarlet-violet-10-destined-rivals-elite-trainer-box": {
@@ -10543,6 +10559,10 @@
     }
   },
   "BESCARDS::ALL": {
+    "pokemon-twilight-masquerade-build-and-battle-kit": {
+      "a": true,
+      "p": false
+    },
     "pokemon-premium-premium-checklane-blister-1-willekeurig": {
       "a": true,
       "p": false
@@ -10564,7 +10584,7 @@
       "p": false
     },
     "pokemon-crown-zenith-v-box-regieleki-regidrago": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-mega-evolution-booster-box-18-boosters": {
