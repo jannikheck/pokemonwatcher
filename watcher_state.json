@@ -181,14 +181,6 @@
     "pokemon-tcg-30th-celebration-booster-bundle-deutsch-jetzt-vorbestellen": {
       "a": false,
       "p": true
-    },
-    "pokemon-30th-celebration-ultra-premium-collection-deutsch-jetzt-vorbestellen": {
-      "a": false,
-      "p": true
-    },
-    "pokemon-30th-celebration-elite-trainer-box-deutsch-jetzt-vorbestellen": {
-      "a": false,
-      "p": true
     }
   },
   "CardCosmos::ALL": {
@@ -213,7 +205,7 @@
       "p": false
     },
     "pokemon-30th-celebration-booster-bundle-englisch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-aura-seeker-m7-booster-display-ohne-folie-japanisch": {
@@ -265,7 +257,7 @@
       "p": false
     },
     "pokemon-center-special-box-set-hiroshima-jpn": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-sv2a-151-20er-display-japanisch": {
@@ -361,7 +353,7 @@
       "p": false
     },
     "pokemon-30th-anniversary-celebration-booster-display-traditional-chinese-traditionelles-chinesisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-scarlet-violet-black-bolt-booster-bundle-englisch": {
@@ -1161,7 +1153,7 @@
       "p": false
     },
     "pok-mon-ninja-spinner-booster-pack-japanisch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-vmax-gift-box-flamara-chn": {
@@ -1285,10 +1277,6 @@
       "p": false
     },
     "pokemon-reisegefahrten-booster-display-deutsch": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-journey-together-3-pack-blister-yanmega-en": {
       "a": false,
       "p": false
     }
@@ -2317,7 +2305,7 @@
       "p": false
     },
     "pokemon-erhabene-helden-mega-meganie-ex-box-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-optimale-ordnung-3-pack-blister-de": {
@@ -4337,7 +4325,7 @@
       "p": false
     },
     "pokemon-entwicklungen-in-paldea-display1": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-paldeas-schicksale-premium-kollektion-skelokrok-ex-bailonda-ex-maskagato-ex": {
@@ -4550,6 +4538,10 @@
     }
   },
   "FantasiaCards::ALL": {
+    "pokemon-30th-celebration-poster-collection-de": {
+      "a": true,
+      "p": false
+    },
     "pokemon-schwert-schild-booster-de": {
       "a": false,
       "p": false
@@ -4575,7 +4567,7 @@
       "p": false
     },
     "pokemon-30th-celebration-sylveon-ex-tin-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-delta-reign-spritzee-blister-eng": {
@@ -4711,7 +4703,7 @@
       "p": false
     },
     "pokemon-30th-celebration-booster-eng-1": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-gem-pack-vol-4-display-s-chn": {
@@ -4759,7 +4751,7 @@
       "p": false
     },
     "pokemon-30th-celebration-display-s-chn": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-weisse-flammen-ordner-kollektion-de": {
@@ -4819,7 +4811,7 @@
       "p": false
     },
     "pokemon-paldea-evolved-booster-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-destined-rivals-elite-trainer-box-eng-kopie": {
@@ -4871,7 +4863,7 @@
       "p": false
     },
     "pokemon-ultra-booster-bundle-scarlet-violet-era-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-first-partner-illustration-collection-series-1-booster-eng": {
@@ -4891,7 +4883,7 @@
       "p": false
     },
     "pokemon-30th-celebration-booster-bundle-eng": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30-jahre-booster-eng": {
@@ -5031,7 +5023,7 @@
       "p": false
     },
     "pokemon-paradox-rift-booster-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-rebel-clash-booster-eng": {
@@ -5733,7 +5725,7 @@
       "p": false
     },
     "de-pokemon-premium-kollektion-ditto-30-jahre": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "de-pokemon-blister-myrapla-duflor-giflor-2-pack": {
@@ -6395,11 +6387,11 @@
       "p": false
     },
     "pokemon-30-jahre-ultra-premium-kollektion-nacht-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30-jahre-ultra-premium-kollektion-tag-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-reisegefahrten-build-battle-de": {
@@ -6415,7 +6407,7 @@
       "p": false
     },
     "pokemon-30-jahre-ditto-premium-kollektion-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30-jahre-ordner-kollektion-de": {
@@ -6423,11 +6415,11 @@
       "p": false
     },
     "pokemon-30-jahre-figuren-kollektion-mewtu-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30-jahre-figuren-kollektion-mew-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-delta-herrschaft-top-trainer-box-de": {
@@ -10595,8 +10587,12 @@
     }
   },
   "BESCARDS::ALL": {
-    "pokemon-tcg-paldea-evolved-premium-checklane-blister": {
+    "pokemon-vivid-voltage-booster-box": {
       "a": true,
+      "p": false
+    },
+    "pokemon-tcg-paldea-evolved-premium-checklane-blister": {
+      "a": false,
       "p": false
     },
     "pokemon-paldea-evolved-3-pack-blister-1-random": {
@@ -10740,7 +10736,7 @@
       "p": false
     },
     "pokemon-eevee-evolutions-tin-2021-1-pc-random-art": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30th-celebration-mini-tin-1-pc": {
@@ -10800,7 +10796,7 @@
       "p": true
     },
     "pokemon-30th-anniversary-collection-ex-box-sylveon-ex": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30th-celebration-ex-box-greninja-ex": {
@@ -10896,7 +10892,7 @@
       "p": false
     },
     "pokemon-prismatic-evolutions-poster-collection": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-prismatic-evolutions-super-premium-collection": {
@@ -11036,7 +11032,7 @@
       "p": false
     },
     "pokemon-charizard-ex-special-collection": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-charizard-ultra-premium-collection-box": {
