@@ -17,7 +17,7 @@
       "p": false
     },
     "pokemon-tcg-first-partner-illustration-collection-2-booster-collection-en-limit-1-person": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-tcg-erste-partner-kollektion-serie-2-booster-kollektion-de-limit-1-person": {
@@ -25,7 +25,7 @@
       "p": false
     },
     "pokemon-tcg-salamence-ex-reshiram-ex-premium-collection-en-limit-1-kunde": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "preis-pokemon-tcg-prismatic-evolutions-sv8-5-elite-trainer-box-en-limit-2-kunde-preorder-mitte-mai": {
@@ -45,11 +45,11 @@
       "p": false
     },
     "pokemon-tcg-erhabene-helden-me2-5-mega-premium-poster-kollektion-de-random-preorder-20-03-2026-limit-2-person": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-tcg-mega-entwicklungen-wachsendes-chaos-me04-36er-display-de-vvk-22-05-26-limit-1-person": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-mega-zygarde-premium-kollektion-de-limit-1-kunde": {
@@ -192,6 +192,18 @@
     }
   },
   "CardCosmos::ALL": {
+    "pokemon-weihnachtsgeschenkbundle-l-japanische-display-collection-japanisch": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-weihnachtsgeschenkbundle-s-30-jahre-pokemon-chinesisch": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-weihnachtsgeschenkbundle-m-chinesische-display-collection-chinesisch": {
+      "a": true,
+      "p": false
+    },
     "pokemon-abyss-eye-30er-display-noshrink-japanisch": {
       "a": true,
       "p": false
@@ -1279,14 +1291,6 @@
     "pokemon-scarlet-violet-journey-together-3-pack-blister-yanmega-en": {
       "a": false,
       "p": false
-    },
-    "pokemon-30-jahre-boosterbundle-deutsch": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-infernape-v-kollektion-englisch": {
-      "a": false,
-      "p": false
     }
   },
   "TradingToys::ALL": {
@@ -1672,6 +1676,34 @@
     }
   },
   "CrispyCards::ALL": {
+    "pokemon-trainer-toolkit-2023-eng": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-mega-heroes-mini-tin-eng": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30-jahre-boosterbundle-eng": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30-jahre-mini-tin-eng": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30-jahre-poster-collection-eng": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30-jahre-collection-feelinara-ex-eng": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30-jahre-kollektion-quajutsu-ex-eng": {
+      "a": true,
+      "p": false
+    },
     "pokemon-30-jahre-mewtu-figuren-kollektion-de": {
       "a": true,
       "p": false
@@ -1689,7 +1721,7 @@
       "p": false
     },
     "pokemon-30-jahre-classic-collection-booster-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-mega-greninja-ex-premium-collection-eng": {
@@ -4519,7 +4551,7 @@
   },
   "FantasiaCards::ALL": {
     "pokemon-schwert-schild-booster-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-gem-pack-booster-bundle-7x-booster-s-chn-1": {
@@ -4623,7 +4655,7 @@
       "p": false
     },
     "pokemon-dschungel-light-booster-knnuddeluff-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-surging-sparks-booster-eng": {
@@ -4971,7 +5003,7 @@
       "p": false
     },
     "pokemon-verlorener-ursprung-booster-deutsch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-terapagos-ultra-premium-collection-eng": {
@@ -5374,12 +5406,16 @@
     }
   },
   "Major Cards TCG::ALL": {
+    "pokemon-mega-entwicklung-booster-display-36-booster-de-b-ware-folienriss": {
+      "a": true,
+      "p": false
+    },
     "erhabene-helden-30-jahre-ordner-bundle-de": {
       "a": true,
       "p": false
     },
     "pokemon-30-jahre-kampfdeck-nachtara-ex-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30-jahre-kampfdeck-psiana-ex-victini-de": {
@@ -5439,11 +5475,11 @@
       "p": false
     },
     "pokemon-30th-celebration-sylveon-ex-box-en": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30th-celebration-poster-collection-en": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30-jahre-boosterbundle-de": {
@@ -5697,11 +5733,11 @@
       "p": false
     },
     "de-pokemon-premium-kollektion-ditto-30-jahre": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "de-pokemon-blister-myrapla-duflor-giflor-2-pack": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "de-pokemon-poster-kollektion-30-jahre-mbe4": {
@@ -6335,7 +6371,7 @@
   },
   "Cardcorner::ALL": {
     "pokemon-30th-celebration-ditto-premium-collection-en": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-celebration-figure-collection-mewtwo-en": {
@@ -6383,7 +6419,7 @@
       "p": false
     },
     "pokemon-30-jahre-ordner-kollektion-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-figuren-kollektion-mewtu-de": {
@@ -6986,7 +7022,7 @@
   "Total Cards::ALL": {},
   "TCG Stadium::ALL": {
     "pokemon-scarlet-and-violet-151-mini-tins-preorder": {
-      "a": true,
+      "a": false,
       "p": true
     },
     "empty-pokemon-tcg-poke-ball-tin-styles-may-vary-no-cards": {
@@ -7100,7 +7136,7 @@
       "p": false
     },
     "megaevoluzione-dominio-delta-box-36-buste-ita": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "30th-celebration-bundle-2-ex-tin-sylveon-greninja-pokemon-tcg-eng": {
@@ -7524,7 +7560,7 @@
       "p": false
     },
     "pokemon-mega-evolution-pitch-black-elite-trainer-box": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-mega-evolution-perfect-order-elite-trainer-box": {
@@ -8037,6 +8073,10 @@
     }
   },
   "Templars Arena::ALL": {
+    "pokemon-tcg-flowing-fists-prerelease-event-ticket": {
+      "a": true,
+      "p": false
+    },
     "pokemon-mid-mid-autumn-moon-festival-gift-box-2026": {
       "a": false,
       "p": false
@@ -8395,10 +8435,6 @@
     }
   },
   "Hobby Addicts::ALL": {
-    "pokemon-30th-celebrations-binder-collection": {
-      "a": false,
-      "p": false
-    },
     "pokemon-unova-poster-collection": {
       "a": false,
       "p": false
@@ -8778,7 +8814,7 @@
       "p": false
     },
     "pokemon-tcg-mega-evolution-perfect-order-3-pack-blister": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-first-partners-illustration-collection": {
@@ -10559,6 +10595,22 @@
     }
   },
   "BESCARDS::ALL": {
+    "pokemon-tcg-paldea-evolved-premium-checklane-blister": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-paldea-evolved-3-pack-blister-1-random": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-virizion-v-box": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-tcg-pokemon-go-elite-trainer-box": {
+      "a": true,
+      "p": false
+    },
     "pokemon-twilight-masquerade-build-and-battle-kit": {
       "a": true,
       "p": false
@@ -10748,7 +10800,7 @@
       "p": true
     },
     "pokemon-30th-anniversary-collection-ex-box-sylveon-ex": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-celebration-ex-box-greninja-ex": {
@@ -11037,10 +11089,6 @@
     },
     "pokemon-crown-zenith-pikachu-vmax-premium-collection": {
       "a": true,
-      "p": false
-    },
-    "pokemon-cyber-judge-booster-box-kr": {
-      "a": false,
       "p": false
     }
   },
