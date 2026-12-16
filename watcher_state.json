@@ -40,10 +40,6 @@
       "a": false,
       "p": true
     },
-    "pokemon-tcg-erste-partner-illustration-booster-kollektion-vol-3-de-limit-1-person": {
-      "a": false,
-      "p": false
-    },
     "pokemon-tcg-erhabene-helden-me2-5-mega-premium-poster-kollektion-de-random-preorder-20-03-2026-limit-2-person": {
       "a": true,
       "p": false
@@ -188,7 +184,11 @@
     }
   },
   "CardCosmos::ALL": {
-    "pokemon-black-bolt-jumbo-booster-display-chn": {
+    "pokemon-white-flare-jumbo-booster-box-chinesisch": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-black-bolt-jumbo-booster-display-chinesisch": {
       "a": false,
       "p": false
     },
@@ -789,7 +789,7 @@
       "p": false
     },
     "pokemon-ewige-rivalen-booster-display-deutsch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-lost-abyss-booster-display-japanisch": {
@@ -4267,7 +4267,7 @@
   },
   "Pokitrio::ALL": {
     "pokemon-151-premium-collection-englisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-delta-herrschaft-display-deutsch": {
@@ -4695,7 +4695,7 @@
       "p": false
     },
     "pokemon-reisegefahrten-display-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-karmesin-purpur-booster-de": {
@@ -4895,7 +4895,7 @@
       "p": false
     },
     "pokemon-30-jahre-booster-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-csv9-stellar-crystal-slim-booster-s-chn": {
@@ -5728,6 +5728,10 @@
     }
   },
   "YONKO TCG::ALL": {
+    "de-pokemon-ordner-kollektion-30-jahre-30c": {
+      "a": true,
+      "p": false
+    },
     "de-pokemon-kampfdecks-30-jahre-psiana-ex-nachtara-ex": {
       "a": true,
       "p": false
@@ -6379,7 +6383,7 @@
       "p": false
     },
     "pokemon-30-jahre-ultra-premium-kollektion-tag-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-reisegefahrten-build-battle-de": {
@@ -6447,7 +6451,7 @@
       "p": false
     },
     "pokemon-30-jahre-booster-bundle-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-poster-kollektion-de": {
@@ -7056,7 +7060,7 @@
       "p": false
     },
     "pokemon-30th-bundle-6-buste-ita": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "bundle-delta-reign-booster-box-2-booster-bundle-30th-celebration-eng": {
@@ -7124,7 +7128,7 @@
       "p": false
     },
     "30th-celebration-elite-trainer-box-pokemon-tcg-eng": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "30th-celebration-ex-tin-greninja-ex-pokemon-tcg-eng": {
@@ -7452,7 +7456,7 @@
       "p": false
     },
     "pokemon-mega-aura-seeker-booster-box-jpn": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-mega-evolution-delta-reign-booster-box": {
@@ -7752,7 +7756,7 @@
       "p": false
     },
     "pokemon-scarlet-violet-triplet-beat-booster-box": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-scarlet-violet-snow-hazard-booster-box": {
@@ -7892,7 +7896,7 @@
       "p": false
     },
     "pokemon-scarlet-violet-night-wanderer-booster-box-japansk": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-mega-evolution-chaos-rising-booster-bundle": {
@@ -8398,18 +8402,6 @@
       "p": false
     },
     "pokemon-obsidian-flames-3-pack-blister-eevee": {
-      "a": false,
-      "p": false
-    },
-    "acrylic-elite-trainer-box-etb-display-for-pokemon-and-magic-display-anti-uv": {
-      "a": true,
-      "p": false
-    },
-    "acrylic-bundle-display-for-pokemon-and-magic-display-anti-uv": {
-      "a": false,
-      "p": false
-    },
-    "acrylic-booster-bundle-display-for-pokemon-and-magic-display-anti-uv": {
       "a": false,
       "p": false
     }
@@ -10587,6 +10579,10 @@
       "a": false,
       "p": false
     },
+    "236197-156085-a8092a-480a3e197ed327fa-92999490000": {
+      "a": true,
+      "p": false
+    },
     "pokemon-virizion-v-box": {
       "a": true,
       "p": false
@@ -10704,7 +10700,7 @@
       "p": false
     },
     "pokemon-back-to-school-erasers-blister": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-delta-reign-elite-trainer-box": {
@@ -10720,11 +10716,11 @@
       "p": false
     },
     "pokemon-30th-celebration-ultra-premium-collection-set-of-2": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-eevee-evolutions-tin-2021-1-pc-random-art": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30th-celebration-mini-tin-1-pc": {
@@ -10924,7 +10920,7 @@
       "p": false
     },
     "pokemon-2-pack-pin-blister-jirachi-celebi": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-ancient-roar-booster-box-kr": {
@@ -11129,88 +11125,12 @@
       "a": false,
       "p": false
     },
-    "pokemon-tcg-scarlet-violet-destined-rivals-elite-trainer-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-mega-forces-tin-mega-zeraora-ex": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-mega-forces-tin-mega-darkrai-ex": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-mega-forces-tin-mega-dragonite-ex": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-mega-evolution-pitch-black-boosters-display-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-mega-evolution-pitch-black-elite-trainer-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-prismatic-evolutions-elite-trainer-box": {
-      "a": false,
-      "p": false
-    },
     "pokemon-tcg-mega-evolution-chaos-rising-boosters-display-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-mega-evolution-chaos-rising-elite-trainer-box": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-knock-out-collection": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-mega-evolution-ascended-heroes-collection-erikas-tangela": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-scarlet-violet-surging-sparks-booster-box-36": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-scarlet-violet-destined-rivals-booster-box-36": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-scarlet-violet-journey-together-booster-box-36": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-scarlet-violet-journey-together-booster-box-18": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-pokemon-day-2026-collection": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-mega-evolution-ascended-heroes-tech-sticker-collection": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-mega-evolution-ascended-heroes-collection": {
       "a": false,
       "p": false
     },
     "120-trading-card-deck-box-with-display-window": {
       "a": true,
-      "p": false
-    },
-    "pokemon-team-rocket-tin": {
-      "a": false,
-      "p": false
-    },
-    "pre-order-pokemon-scarlet-violet-9-journey-together-elite-trainer-box": {
-      "a": false,
       "p": false
     }
   }
