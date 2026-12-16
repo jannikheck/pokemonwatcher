@@ -90,6 +90,10 @@
     }
   },
   "Feenturm::ALL": {
+    "pokemon-tcg-mega-evolution-delta-reign-delta-herrschaft-booster-bundle-englisch": {
+      "a": true,
+      "p": false
+    },
     "pokemon-tcg-mega-evolution-flowing-fists-top-trainer-box-deutsch-exklusiver-bundartikel": {
       "a": false,
       "p": true
@@ -184,6 +188,10 @@
     }
   },
   "CardCosmos::ALL": {
+    "pokemon-black-bolt-jumbo-booster-display-chn": {
+      "a": false,
+      "p": false
+    },
     "pokemon-weihnachtsgeschenkbundle-l-japanische-display-collection-japanisch": {
       "a": true,
       "p": false
@@ -1153,7 +1161,7 @@
       "p": false
     },
     "pok-mon-ninja-spinner-booster-pack-japanisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-vmax-gift-box-flamara-chn": {
@@ -1535,7 +1543,7 @@
       "p": false
     },
     "pokemon-glurak-ex-card-sleeves-65-premium-collection-charizard-ex": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-sammelkartenspiel-top-trainer-box-karmesin-purpur-stuermische-funken": {
@@ -5483,7 +5491,7 @@
       "p": false
     },
     "pokemon-30-jahre-poster-kollektion-deutsch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-tag-nacht-tin-bundle-deutsch": {
@@ -6362,32 +6370,12 @@
     }
   },
   "Cardcorner::ALL": {
-    "pokemon-30th-celebration-ditto-premium-collection-en": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-30th-celebration-figure-collection-mewtwo-en": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-30th-celebration-figure-collection-mew-en": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-30th-celebration-ultra-premium-collection-night-en": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-30th-celebration-ultra-premium-collection-day-en": {
-      "a": false,
-      "p": false
-    },
     "pokemon-30th-celebration-binder-collection-en": {
       "a": true,
       "p": false
     },
     "pokemon-30-jahre-ultra-premium-kollektion-nacht-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-ultra-premium-kollektion-tag-de": {
@@ -6423,7 +6411,7 @@
       "p": false
     },
     "pokemon-delta-herrschaft-top-trainer-box-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-delta-herrschaft-3-pack-blister-de": {
@@ -6459,7 +6447,7 @@
       "p": false
     },
     "pokemon-30-jahre-booster-bundle-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30-jahre-poster-kollektion-de": {
@@ -10596,7 +10584,7 @@
       "p": false
     },
     "pokemon-paldea-evolved-3-pack-blister-1-random": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-virizion-v-box": {
@@ -10716,7 +10704,7 @@
       "p": false
     },
     "pokemon-back-to-school-erasers-blister": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-delta-reign-elite-trainer-box": {
@@ -10736,7 +10724,7 @@
       "p": false
     },
     "pokemon-eevee-evolutions-tin-2021-1-pc-random-art": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-celebration-mini-tin-1-pc": {
@@ -10936,7 +10924,7 @@
       "p": false
     },
     "pokemon-2-pack-pin-blister-jirachi-celebi": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-ancient-roar-booster-box-kr": {
