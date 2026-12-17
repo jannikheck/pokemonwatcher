@@ -1,5 +1,9 @@
 {
   "TCGViert::ALL": {
+    "pokemon-tcg-mega-evolution-delta-reign-me06-3-pack-blister-en-limit-max-2-person": {
+      "a": true,
+      "p": false
+    },
     "pokemon-tcg-mega-entwicklungen-delta-herrschaft-me06-3-pack-blister-de-limit-3-person": {
       "a": true,
       "p": false
@@ -4903,7 +4907,7 @@
       "p": false
     },
     "pokemon-30th-celebration-booster-bundle-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-booster-eng": {
@@ -6386,6 +6390,10 @@
     }
   },
   "Cardcorner::ALL": {
+    "pokemon-dunkelnacht-build-battle-de": {
+      "a": true,
+      "p": false
+    },
     "pokemon-30th-celebration-binder-collection-en": {
       "a": true,
       "p": false
@@ -6483,11 +6491,11 @@
       "p": false
     },
     "pokemon-30-jahre-quajutsu-ex-kollektion-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30-jahre-feelinara-ex-kollektion-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30-jahre-nacht-tin-de": {
