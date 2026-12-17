@@ -4546,6 +4546,18 @@
     }
   },
   "FantasiaCards::ALL": {
+    "pokemon-30th-celebration-binder-collection-eng": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30-jahre-ultra-premium-kollektion-nachtara-de-kopie": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30-jahre-ultra-premium-kollektion-psiana-de-kopie": {
+      "a": true,
+      "p": false
+    },
     "pokemon-30th-celebration-poster-collection-de": {
       "a": true,
       "p": false
@@ -4635,7 +4647,7 @@
       "p": false
     },
     "pokemon-30th-celebration-elite-trainer-box-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-gem-pack-vol-2-booster-s-chn-1": {
@@ -4759,7 +4771,7 @@
       "p": false
     },
     "pokemon-30th-celebration-display-s-chn": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-weisse-flammen-ordner-kollektion-de": {
@@ -4895,7 +4907,7 @@
       "p": false
     },
     "pokemon-30-jahre-booster-eng": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-csv9-stellar-crystal-slim-booster-s-chn": {
@@ -5463,7 +5475,7 @@
       "p": false
     },
     "pokemon-delta-herrschaft-booster-display-36er-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-mega-entwicklung-booster-display-36-booster-deutsch": {
@@ -6415,7 +6427,7 @@
       "p": false
     },
     "pokemon-delta-herrschaft-top-trainer-box-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-delta-herrschaft-3-pack-blister-de": {
@@ -7072,7 +7084,7 @@
       "p": false
     },
     "bundle-6-buste-30-anniversario-6-bustine-buio-pesto-pokemon-tcg-ita": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "mega-evolution-delta-reign-booster-bundle-6-bustine-pokemon-tcg-eng": {
@@ -7084,7 +7096,7 @@
       "p": false
     },
     "mega-evolution-delta-reign-booster-box-36-bustine-pokemon-tcg-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "bundle-dominio-delta-box-36-bundle-6-buste-30-anniversario": {
