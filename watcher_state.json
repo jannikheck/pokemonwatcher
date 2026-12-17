@@ -90,6 +90,10 @@
     }
   },
   "Feenturm::ALL": {
+    "pokemon-geschenkbox": {
+      "a": true,
+      "p": false
+    },
     "pokemon-tcg-mega-evolution-delta-reign-delta-herrschaft-booster-bundle-englisch": {
       "a": true,
       "p": false
@@ -212,10 +216,6 @@
       "a": true,
       "p": false
     },
-    "pokemon-megaentwicklung-optimale-ordnung-booster-pack-deutsch": {
-      "a": false,
-      "p": false
-    },
     "pokemon-30th-celebration-booster-bundle-englisch": {
       "a": true,
       "p": false
@@ -273,10 +273,6 @@
       "p": false
     },
     "pokemon-sv2a-151-20er-display-japanisch": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-mega-evolution-delta-reign-booster-englisch": {
       "a": false,
       "p": false
     },
@@ -433,7 +429,7 @@
       "p": false
     },
     "pokemon-mega-inferno-x-display-japanisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-collect-151-first-partner-glumanda-display-set-chinesisch": {
@@ -1021,10 +1017,6 @@
       "p": false
     },
     "pokemon-optimale-ordnung-booster-display-deutsch": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-gem-pack-badge-set-chinesisch": {
       "a": false,
       "p": false
     },
@@ -4270,6 +4262,14 @@
     }
   },
   "Pokitrio::ALL": {
+    "pokemon-ascended-heroes-elite-trainer-box-englisch": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-ascended-heroes-booster-bundle-englisch": {
+      "a": true,
+      "p": false
+    },
     "pokemon-151-premium-collection-englisch": {
       "a": false,
       "p": false
@@ -5296,6 +5296,10 @@
     }
   },
   "CardBuddies::ALL": {
+    "30-jahre-booster-bundle-de": {
+      "a": false,
+      "p": false
+    },
     "pokemon-deckbau-kollektion-de": {
       "a": false,
       "p": false
@@ -5749,11 +5753,11 @@
       "p": false
     },
     "de-pokemon-kampfdecks-30-jahre-psiana-ex-nachtara-ex": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "de-pokemon-premium-kollektion-ditto-30-jahre": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "de-pokemon-blister-myrapla-duflor-giflor-2-pack": {
@@ -6390,6 +6394,22 @@
     }
   },
   "Cardcorner::ALL": {
+    "pokemon-30th-celebration-mini-tin-en": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30th-celebration-booster-bundle-en": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-delta-reign-elite-trainer-box-en": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-delta-reign-display-en": {
+      "a": true,
+      "p": false
+    },
     "pokemon-dunkelnacht-build-battle-de": {
       "a": true,
       "p": false
@@ -6403,7 +6423,7 @@
       "p": false
     },
     "pokemon-30-jahre-ultra-premium-kollektion-tag-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-reisegefahrten-build-battle-de": {
@@ -6423,7 +6443,7 @@
       "p": false
     },
     "pokemon-30-jahre-ordner-kollektion-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30-jahre-figuren-kollektion-mewtu-de": {
@@ -6447,7 +6467,7 @@
       "p": false
     },
     "pokemon-delta-herrschaft-display-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "verlorener-ursprung-top-trainer-box-de": {
@@ -6575,7 +6595,7 @@
       "p": false
     },
     "pokemon-wachsendes-chaos-display-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-wachsendes-chaos-top-trainer-box-de": {
@@ -10720,7 +10740,7 @@
       "p": false
     },
     "pokemon-back-to-school-erasers-blister": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-delta-reign-elite-trainer-box": {
@@ -10740,7 +10760,7 @@
       "p": false
     },
     "pokemon-eevee-evolutions-tin-2021-1-pc-random-art": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-celebration-mini-tin-1-pc": {
@@ -10940,7 +10960,7 @@
       "p": false
     },
     "pokemon-2-pack-pin-blister-jirachi-celebi": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-ancient-roar-booster-box-kr": {
