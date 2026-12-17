@@ -1781,7 +1781,7 @@
       "p": false
     },
     "pokemon-delta-herrschaft-top-trainer-box-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30-jahre-2-pack-blister-de": {
@@ -2261,7 +2261,7 @@
       "p": false
     },
     "pokemon-wachsendes-chaos-display-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-wachsendes-chaos-top-trainer-box-de": {
@@ -4283,7 +4283,7 @@
       "p": false
     },
     "pokemon-crown-zenith-elite-trainer-box-etb-englisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-phantasmal-flames-display-englisch": {
@@ -4779,7 +4779,7 @@
       "p": false
     },
     "pokemon-30th-celebration-display-s-chn": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-weisse-flammen-ordner-kollektion-de": {
@@ -6427,7 +6427,7 @@
       "p": false
     },
     "pokemon-30-jahre-ultra-premium-kollektion-tag-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-reisegefahrten-build-battle-de": {
@@ -8744,10 +8744,6 @@
       "p": false
     },
     "pokemon-prismatic-evolutions-tech-sticker-collection-1-pack": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-pokemon-go-mini-tins-assorted": {
       "a": false,
       "p": false
     }
