@@ -192,6 +192,10 @@
     }
   },
   "CardCosmos::ALL": {
+    "pokemon-pokemon-30th-celebration-elite-trainer-box-englisch": {
+      "a": true,
+      "p": false
+    },
     "pokemon-white-flare-jumbo-booster-box-chinesisch": {
       "a": false,
       "p": false
@@ -317,7 +321,7 @@
       "p": false
     },
     "pokemon-30th-celebration-m6a-booster-display-koreanisch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-karmesin-purpur-151-zapdos-ex-kollektion-deutsch": {
@@ -1249,7 +1253,7 @@
       "p": false
     },
     "pokemon-30-jahre-ultra-premium-kollektion-nacht-deutsch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-151c-collect-151-journey-booster-display-chinesisch": {
@@ -4329,7 +4333,7 @@
       "p": false
     },
     "pokemon-phantasmal-flames-elite-trainer-box": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-wachsendes-chaos-display": {
@@ -4675,7 +4679,7 @@
       "p": false
     },
     "pokemon-surging-sparks-booster-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-mewtwo-vstar-box-s-chn": {
@@ -6403,7 +6407,7 @@
       "p": false
     },
     "pokemon-delta-reign-elite-trainer-box-en": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-delta-reign-display-en": {
@@ -6511,11 +6515,11 @@
       "p": false
     },
     "pokemon-30-jahre-quajutsu-ex-kollektion-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-feelinara-ex-kollektion-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-nacht-tin-de": {
@@ -7200,7 +7204,7 @@
       "p": false
     },
     "bundle-set-allenatore-30-anniversario-buio-pesto-pokemon-tcg-ita": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30th-poster-collection-ita": {
@@ -7260,7 +7264,7 @@
       "p": false
     },
     "megaevoluzione-buio-pesto-bundle-6-bustine-pokemon-tcg-ita": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "mega-evolution-moonlit-bundle-collector-tin-gengar-clefable-pokemon-tcg-eng": {
@@ -7467,6 +7471,10 @@
     }
   },
   "TCGStore.se::ALL": {
+    "pokemon-tcg-30th-celebration-mew-figure-collection": {
+      "a": true,
+      "p": false
+    },
     "pokemon-tcg-first-partner-illustration-collection-series-3": {
       "a": true,
       "p": false
@@ -7480,7 +7488,7 @@
       "p": false
     },
     "pokemon-tcg-30th-celebration-mewtwo-figure-collection": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-tcg-30th-celebration-ditto-premium-collection": {
@@ -10813,11 +10821,11 @@
     },
     "pokemon-30th-anniversary-tech-sticker-lucario": {
       "a": true,
-      "p": true
+      "p": false
     },
     "pokemon-30th-anniversary-tech-sticker-alolan-exeggutor": {
       "a": true,
-      "p": true
+      "p": false
     },
     "pokemon-30th-anniversary-collection-ex-box-sylveon-ex": {
       "a": true,
@@ -11056,7 +11064,7 @@
       "p": false
     },
     "pokemon-charizard-ex-special-collection": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-charizard-ultra-premium-collection-box": {
@@ -11064,7 +11072,7 @@
       "p": false
     },
     "pokemon-charizard-ex-super-premium-collection": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-clay-burst-booster-box-kr": {
