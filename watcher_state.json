@@ -147,7 +147,7 @@
       "p": true
     },
     "pokemon-mega-evolution-pitch-black-booster-bundle-englisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-mega-evolution-pitch-black-top-trainer-box-englisch": {
@@ -192,6 +192,10 @@
     }
   },
   "CardCosmos::ALL": {
+    "pokemon-gem-pack-vol-8-booster-box-chinesisch": {
+      "a": false,
+      "p": false
+    },
     "pokemon-pokemon-30th-celebration-elite-trainer-box-englisch": {
       "a": true,
       "p": false
@@ -237,6 +241,10 @@
       "p": false
     },
     "pokemon-karmesin-purpur-maskerade-im-zwielicht-booster-bundle-deutsch": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30th-celebration-sylveon-ex-box-chinesisch": {
       "a": true,
       "p": false
     },
@@ -308,6 +316,10 @@
       "a": true,
       "p": false
     },
+    "pokemon-30th-celebration-starter-promo-komplettset-mit-27-karten-japanisch": {
+      "a": true,
+      "p": false
+    },
     "pokemon-white-flare-csv10-6c-slim-booster-display-chinesisch": {
       "a": false,
       "p": false
@@ -336,8 +348,52 @@
       "a": false,
       "p": false
     },
+    "pokemon-30th-celebration-futuristic-box-chinesisch": {
+      "a": false,
+      "p": false
+    },
     "pokemon-aura-seeker-m7-booster-display-japanisch": {
       "a": false,
+      "p": false
+    },
+    "pokemon-30th-celebration-card-set-komplettset-mit-9-sets-regionen-japanisch": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30th-celebration-card-set-paldea-felori-krokel-kwaks-japanisch": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30th-celebration-card-set-galar-chimpep-hopplo-memmeon-japanisch": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30th-celebration-card-set-alola-bauz-flamiau-robball-japanisch": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30th-celebration-card-set-kalos-igamaro-fynx-froxy-japanisch": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30th-celebration-card-set-einall-serpifeu-floink-ottaro-japanisch": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30th-celebration-card-set-sinnoh-chelast-panflam-plinfa-japanisch": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30th-celebration-card-set-hoenn-geckarbor-flemmli-hydropi-jpn": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30th-celebration-card-set-johto-endivie-feurigel-karnimani-japanisch": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-30th-celebration-card-set-kanto-bisasam-glumanda-schiggy-japanisch": {
+      "a": true,
       "p": false
     },
     "pokemon-mega-evolution-pitch-black-booster-display-englisch": {
@@ -392,7 +448,19 @@
       "a": false,
       "p": false
     },
+    "pokemon-holiday-figures-calendar-englisch": {
+      "a": false,
+      "p": false
+    },
     "pokemon-primordial-arts-torrent-cs3bc-jumbo-display-chinesisch": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-trainers-toolkit-2024-deutsch": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-trainer-toolkit-2025-deutsch": {
       "a": false,
       "p": false
     },
@@ -512,11 +580,19 @@
       "a": false,
       "p": false
     },
+    "pokemon-sammelkoffer-herbst-2024-de": {
+      "a": false,
+      "p": false
+    },
     "pokemon-scarlet-violet-obsidianflames-eevee-3-pack-blister-englisch": {
       "a": false,
       "p": false
     },
     "pokemon-ionos-bellibolt-ex-premium-collection-en": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-collector-chest-fall-2024-en": {
       "a": false,
       "p": false
     },
@@ -561,6 +637,10 @@
       "p": false
     },
     "pokemon-shrouded-fable-kingdra-ex-special-collection-box-englisch": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-karmesin-purpur-paradoxrift-fun-pack-deutsch": {
       "a": false,
       "p": false
     },
@@ -680,6 +760,10 @@
       "a": false,
       "p": false
     },
+    "pokemon-festtagskalender-2025-deutsch": {
+      "a": false,
+      "p": false
+    },
     "pokemon-karmesin-purpur-schwarze-blitze-tech-sticker-kollektion-de": {
       "a": false,
       "p": false
@@ -789,6 +873,10 @@
       "p": false
     },
     "pokemon-schillerndes-katapuldra-vmax-kollektion-deutsch": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-sammelkoffer-glurak-herbst-2023-deutsch": {
       "a": false,
       "p": false
     },
@@ -1024,6 +1112,10 @@
       "a": false,
       "p": false
     },
+    "pokemon-gem-pack-badge-set-chinesisch": {
+      "a": false,
+      "p": false
+    },
     "pokemon-scarlet-violet-destined-rivals-sleeved-booster-en": {
       "a": false,
       "p": false
@@ -1156,6 +1248,10 @@
       "a": false,
       "p": false
     },
+    "pokemon-30th-celebration-premium-deck-set-espeon-umbreon-japanisch": {
+      "a": false,
+      "p": false
+    },
     "pokemon-shining-fates-boltund-v-tin-box-englisch": {
       "a": false,
       "p": false
@@ -1181,6 +1277,10 @@
       "p": false
     },
     "pokemon-vmax-gift-box-aquana-chn": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-karmesin-purpur-reisegefahrten-hops-zacian-ex-box-de": {
       "a": false,
       "p": false
     },
@@ -1272,7 +1372,15 @@
       "a": false,
       "p": false
     },
+    "pokemon-scarlet-violet-journey-together-hops-zacian-ex-box-en": {
+      "a": false,
+      "p": false
+    },
     "pokemon-karmesin-purpur-booster-display-deutsch": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-25th-anniversary-gardevoir-box-chinesisch": {
       "a": false,
       "p": false
     },
@@ -4278,14 +4386,6 @@
       "a": false,
       "p": false
     },
-    "pokemon-delta-herrschaft-display-deutsch": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-crown-zenith-elite-trainer-box-etb-englisch": {
-      "a": false,
-      "p": false
-    },
     "pokemon-phantasmal-flames-display-englisch": {
       "a": true,
       "p": false
@@ -4563,7 +4663,7 @@
       "p": false
     },
     "pokemon-30-jahre-ultra-premium-kollektion-psiana-de-kopie": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-celebration-poster-collection-de": {
@@ -5300,6 +5400,10 @@
     }
   },
   "CardBuddies::ALL": {
+    "acryl-case-f-r-pokemon-ultra-premium-collection-box-151": {
+      "a": false,
+      "p": false
+    },
     "30-jahre-booster-bundle-de": {
       "a": false,
       "p": false
@@ -5769,7 +5873,7 @@
       "p": false
     },
     "de-pokemon-poster-kollektion-30-jahre-mbe4": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "nanoblock-pokemon-sets": {
@@ -6478,10 +6582,6 @@
       "a": false,
       "p": false
     },
-    "ultra-premium-kollektion-glurak-de": {
-      "a": false,
-      "p": false
-    },
     "paldeas-schicksale-tin-de": {
       "a": false,
       "p": false
@@ -7047,7 +7147,24 @@
       "p": false
     }
   },
-  "Total Cards::ALL": {},
+  "Total Cards::ALL": {
+    "pokemon-mega-evolution-stacking-tin-mega-diancie": {
+      "a": false,
+      "p": true
+    },
+    "pokemon-mega-evolution-stacking-tin-mega-lucario": {
+      "a": false,
+      "p": true
+    },
+    "pokemon-mega-evolution-stacking-tin-mega-gengar": {
+      "a": false,
+      "p": true
+    },
+    "pokemon-mega-lucario-z-ex-premium-collection": {
+      "a": false,
+      "p": true
+    }
+  },
   "TCG Stadium::ALL": {
     "pokemon-tcg-scarlet-violet-sv10-destined-rivals-booster-box": {
       "a": false,
@@ -7475,6 +7592,10 @@
     }
   },
   "TCGStore.se::ALL": {
+    "pokemon-mega-evolution-ascended-heroes-mini-tins-5-pack": {
+      "a": true,
+      "p": false
+    },
     "pokemon-tcg-30th-celebration-mew-figure-collection": {
       "a": true,
       "p": false
@@ -7512,7 +7633,7 @@
       "p": false
     },
     "pokemon-mega-evolution-delta-reign-booster-box": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-tcg-30th-celebration-booster-box-kor": {
@@ -7968,7 +8089,7 @@
       "p": false
     },
     "pokemon-tcg-mega-greninja-ex-premium-collection": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-scarlet-violet-10-destined-rivals-elite-trainer-box": {
@@ -8092,7 +8213,7 @@
       "p": false
     },
     "pokemon-scarlet-violet-9-journey-together-booster-box": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-scarlet-violet-4-5-paldean-fates-great-tusk-ex-iron-treads-ex-premium-collection-box": {
