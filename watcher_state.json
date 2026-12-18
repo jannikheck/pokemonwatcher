@@ -7049,6 +7049,10 @@
   },
   "Total Cards::ALL": {},
   "TCG Stadium::ALL": {
+    "pokemon-tcg-scarlet-violet-sv10-destined-rivals-booster-box": {
+      "a": false,
+      "p": false
+    },
     "pokemon-scarlet-and-violet-151-mini-tins-preorder": {
       "a": false,
       "p": true
