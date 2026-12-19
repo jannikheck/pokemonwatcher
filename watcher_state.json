@@ -5420,6 +5420,10 @@
     }
   },
   "CardBuddies::ALL": {
+    "acryl-case-f-r-pokemon-ultra-premium-collection-box-151": {
+      "a": false,
+      "p": false
+    },
     "30-jahre-booster-bundle-de": {
       "a": false,
       "p": false
@@ -6591,7 +6595,7 @@
       "p": false
     },
     "pokemon-delta-herrschaft-display-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "verlorener-ursprung-top-trainer-box-de": {
