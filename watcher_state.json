@@ -4935,7 +4935,7 @@
       "p": false
     },
     "pokemon-gem-pack-vol-1-promo-booster-cn": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-phantasmal-flames-sleeved-booster-eng": {
@@ -6571,7 +6571,7 @@
       "p": false
     },
     "pokemon-30-jahre-ordner-kollektion-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-figuren-kollektion-mewtu-de": {
@@ -7186,20 +7186,12 @@
     }
   },
   "TCG Stadium::ALL": {
+    "pokemon-poke-ball-tin-great-ball-q4-2024style-may-vary": {
+      "a": false,
+      "p": false
+    },
     "pokemon-tcg-scarlet-violet-sv10-destined-rivals-booster-box": {
       "a": true,
-      "p": false
-    },
-    "pokemon-scarlet-and-violet-151-mini-tins-preorder": {
-      "a": false,
-      "p": true
-    },
-    "empty-pokemon-tcg-poke-ball-tin-styles-may-vary-no-cards": {
-      "a": false,
-      "p": false
-    },
-    "empty-pokemon-tcg-tin-assorted-styles-no-cards-3-each": {
-      "a": false,
       "p": false
     }
   },
