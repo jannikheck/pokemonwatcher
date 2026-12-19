@@ -4654,6 +4654,10 @@
     }
   },
   "FantasiaCards::ALL": {
+    "pokemon-151-scarlet-violet-booster-bundle-eng": {
+      "a": true,
+      "p": false
+    },
     "pokemon-ascended-heroes-elite-trainer-box-eng-kopie": {
       "a": true,
       "p": false
@@ -7309,7 +7313,7 @@
       "p": false
     },
     "30th-celebration-elite-trainer-box-pokemon-tcg-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "30th-celebration-ex-tin-greninja-ex-pokemon-tcg-eng": {
