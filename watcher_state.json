@@ -4654,6 +4654,10 @@
     }
   },
   "FantasiaCards::ALL": {
+    "pokemon-30-jahre-klassische-sammlung-booster-de": {
+      "a": true,
+      "p": false
+    },
     "pokemon-151-scarlet-violet-booster-bundle-eng": {
       "a": true,
       "p": false
@@ -5893,7 +5897,7 @@
       "p": false
     },
     "de-pokemon-poster-kollektion-30-jahre-mbe4": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "nanoblock-pokemon-sets": {
@@ -7187,11 +7191,11 @@
   },
   "TCG Stadium::ALL": {
     "pokemon-poke-ball-tin-great-ball-q4-2024style-may-vary": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-tcg-scarlet-violet-sv10-destined-rivals-booster-box": {
-      "a": true,
+      "a": false,
       "p": false
     }
   },
