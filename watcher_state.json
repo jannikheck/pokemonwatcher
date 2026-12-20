@@ -1780,6 +1780,10 @@
     }
   },
   "CrispyCards::ALL": {
+    "pokemon-pokemon-deck-crafters-collection-de": {
+      "a": true,
+      "p": false
+    },
     "pokemon-trainer-toolkit-2023-eng": {
       "a": true,
       "p": false
@@ -6531,7 +6535,7 @@
       "p": false
     },
     "pokemon-30th-celebration-booster-bundle-en": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-delta-reign-elite-trainer-box-en": {
@@ -10889,7 +10893,7 @@
       "p": false
     },
     "pokemon-delta-reign-elite-trainer-box": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-delta-reign-booster-box": {
