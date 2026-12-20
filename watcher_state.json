@@ -1905,7 +1905,7 @@
       "p": false
     },
     "pokemon-30-jahre-boosterbundle-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-battle-styles-premium-3-pack-blister-eng": {
@@ -4655,7 +4655,7 @@
   },
   "FantasiaCards::ALL": {
     "pokemon-30-jahre-klassische-sammlung-booster-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-151-scarlet-violet-booster-bundle-eng": {
@@ -5231,7 +5231,7 @@
       "p": false
     },
     "pokemon-erhabene-helden-booster-de-1": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-astralglanz-booster-deutsch": {
@@ -6583,7 +6583,7 @@
       "p": false
     },
     "pokemon-30-jahre-figuren-kollektion-mew-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-delta-herrschaft-top-trainer-box-de": {
@@ -7191,7 +7191,7 @@
   },
   "TCG Stadium::ALL": {
     "pokemon-poke-ball-tin-great-ball-q4-2024style-may-vary": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-scarlet-violet-sv10-destined-rivals-booster-box": {
