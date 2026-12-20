@@ -4655,7 +4655,7 @@
   },
   "FantasiaCards::ALL": {
     "pokemon-30-jahre-klassische-sammlung-booster-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-151-scarlet-violet-booster-bundle-eng": {
@@ -4755,7 +4755,7 @@
       "p": false
     },
     "pokemon-gem-pack-vol-7-booster-s-chn": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30th-celebration-2-pack-blister-eng-vorbestellung": {
@@ -11225,38 +11225,6 @@
       "p": false
     },
     "pokemon-combined-powers-premium-collection": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-crimson-haze-booster-box-kr": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-crown-zenith-elite-trainer-box": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-crown-zenith-mini-tin": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-crown-zenith-mini-tin-display-10x": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-crown-zenith-premium-figure-collection-1-willekeurige-variant": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-crown-zenith-tin-1-willekeurige-variant": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-crown-zenith-unown-v-lugia-v-special-collection-box": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-crown-zenith-pikachu-vmax-premium-collection": {
       "a": true,
       "p": false
     }
