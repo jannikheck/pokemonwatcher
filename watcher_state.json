@@ -220,15 +220,7 @@
       "a": true,
       "p": false
     },
-    "pokemon-abyss-eye-30er-display-noshrink-japanisch": {
-      "a": true,
-      "p": false
-    },
     "pokemon-30th-celebration-booster-bundle-englisch": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-aura-seeker-m7-booster-display-ohne-folie-japanisch": {
       "a": true,
       "p": false
     },
@@ -1393,6 +1385,10 @@
       "p": false
     },
     "pokemon-reisegefahrten-booster-display-deutsch": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-25th-anniversary-rayquaza-box-chn": {
       "a": false,
       "p": false
     }
@@ -4723,7 +4719,7 @@
       "p": false
     },
     "pokemon-30th-celebration-sylveon-ex-tin-eng": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-delta-reign-spritzee-blister-eng": {
@@ -5859,7 +5855,7 @@
       "p": false
     },
     "pokemon-me02-5-erhabene-helden-top-trainer-box-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-151-poster-kollektion": {
@@ -7261,7 +7257,7 @@
       "p": false
     },
     "mega-evolution-delta-reign-booster-bundle-6-bustine-pokemon-tcg-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "mega-evolution-delta-reign-elite-trainer-box-pokemon-tcg-eng": {
@@ -10869,7 +10865,7 @@
       "p": false
     },
     "pokemon-phantasmal-flames-elite-trainer-box": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-black-bolt-elite-trainer-box": {
