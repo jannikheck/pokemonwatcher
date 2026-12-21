@@ -192,12 +192,20 @@
     }
   },
   "CardCosmos::ALL": {
-    "cardcosmos-pokemon-booster-box-acryl-case-japan-large": {
+    "pokemon-aura-seeker-m7-booster-display-koreanisch": {
       "a": false,
       "p": false
     },
+    "cardcosmos-magnetic-acryl-case-booster-bundle": {
+      "a": true,
+      "p": false
+    },
+    "cardcosmos-pokemon-booster-box-acryl-case-japan-large": {
+      "a": true,
+      "p": false
+    },
     "cardcosmos-pokemon-booster-box-acryl-case-japan-small": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-gem-pack-vol-8-booster-box-chinesisch": {
@@ -333,7 +341,7 @@
       "p": false
     },
     "pokemon-30th-celebration-m6a-booster-display-koreanisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-karmesin-purpur-151-zapdos-ex-kollektion-deutsch": {
@@ -357,7 +365,7 @@
       "p": false
     },
     "pokemon-30th-celebration-card-set-komplettset-mit-9-sets-regionen-japanisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-celebration-card-set-paldea-felori-krokel-kwaks-japanisch": {
@@ -393,7 +401,7 @@
       "p": false
     },
     "pokemon-30th-celebration-card-set-kanto-bisasam-glumanda-schiggy-japanisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-mega-evolution-pitch-black-booster-display-englisch": {
@@ -1241,7 +1249,7 @@
       "p": false
     },
     "pokemon-ninja-spinner-binder-bundle-japanisch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-vmax-gift-box-blitza-chn": {
@@ -1345,10 +1353,6 @@
       "p": false
     },
     "pokemon-v-power-endynalos-v-tin-box-deutsch": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-karmesin-purpur-reisegefahrten-booster-display-de": {
       "a": false,
       "p": false
     }
@@ -4614,6 +4618,14 @@
     }
   },
   "FantasiaCards::ALL": {
+    "pokemon-delta-herrschaft-top-trainer-box-de-1": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-delta-reign-booster-eng-1": {
+      "a": true,
+      "p": false
+    },
     "pokemon-30-jahre-klassische-sammlung-booster-de": {
       "a": false,
       "p": false
@@ -4643,7 +4655,7 @@
       "p": false
     },
     "pokemon-30-jahre-ultra-premium-kollektion-nachtara-de-kopie": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-ultra-premium-kollektion-psiana-de-kopie": {
@@ -4727,7 +4739,7 @@
       "p": false
     },
     "pokemon-delta-herrschaft-booster-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-gem-pack-vol-6-booster-s-chn": {
@@ -4863,7 +4875,7 @@
       "p": false
     },
     "pokemon-30th-celebration-display-s-chn": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-weisse-flammen-ordner-kollektion-de": {
@@ -4951,7 +4963,7 @@
       "p": false
     },
     "fantasiacards-x-piicardchu-pokemon-graded-card-bag-limited-time": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-evolutions-booster-eng": {
@@ -5857,7 +5869,7 @@
       "p": false
     },
     "de-pokemon-poster-kollektion-30-jahre-mbe4": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "nanoblock-pokemon-sets": {
@@ -7150,7 +7162,7 @@
     }
   },
   "TCG Stadium::ALL": {
-    "pokemon-tcg-scarlet-violet-sv10-destined-rivals-booster-box": {
+    "pokemon-crown-zenith-pikachu-vmax-special-collection-box": {
       "a": false,
       "p": false
     }
@@ -7573,7 +7585,7 @@
       "p": false
     },
     "pokemon-tcg-first-partner-illustration-collection-series-3": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-mega-evolution-delta-reign-half-booster-box": {
@@ -7658,10 +7670,6 @@
     },
     "pokemon-30th-celebration-card-set-first-partner-gen-2-jpn": {
       "a": true,
-      "p": false
-    },
-    "pokemon-30th-celebration-card-set-first-partner-gen-1-jpn": {
-      "a": false,
       "p": false
     },
     "pokemon-mega-evolution-ascended-heroes-elite-trainer-box": {
@@ -10821,7 +10829,7 @@
       "p": false
     },
     "pokemon-phantasmal-flames-elite-trainer-box": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-black-bolt-elite-trainer-box": {
@@ -10841,7 +10849,7 @@
       "p": false
     },
     "pokemon-back-to-school-erasers-blister": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-delta-reign-elite-trainer-box": {
@@ -11061,7 +11069,7 @@
       "p": false
     },
     "pokemon-2-pack-pin-blister-jirachi-celebi": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-ancient-roar-booster-box-kr": {
@@ -11161,7 +11169,7 @@
       "p": false
     },
     "pokemon-charizard-ex-special-collection": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-charizard-ultra-premium-collection-box": {
@@ -11169,7 +11177,7 @@
       "p": false
     },
     "pokemon-charizard-ex-super-premium-collection": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-clay-burst-booster-box-kr": {
