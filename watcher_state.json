@@ -192,6 +192,14 @@
     }
   },
   "CardCosmos::ALL": {
+    "cardcosmos-pokemon-booster-box-acryl-case-japan-large": {
+      "a": false,
+      "p": false
+    },
+    "cardcosmos-pokemon-booster-box-acryl-case-japan-small": {
+      "a": false,
+      "p": false
+    },
     "pokemon-gem-pack-vol-8-booster-box-chinesisch": {
       "a": false,
       "p": false
@@ -1341,54 +1349,6 @@
       "p": false
     },
     "pokemon-karmesin-purpur-reisegefahrten-booster-display-de": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-30-jahre-ultra-premium-kollektion-nacht-deutsch": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-151c-collect-151-journey-booster-display-chinesisch": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-lohgock-ex-spezial-kollektion-de": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-30-jahre-ultra-premium-kollektion-tag-deutsch": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-prismatische-entwicklungen-prem-figuren-kollektion-deutsch": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-journey-together-hops-zacian-ex-box-en": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-karmesin-purpur-booster-display-deutsch": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-25th-anniversary-gardevoir-box-chinesisch": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-scarlet-violet-journey-together-3-pack-blister-scrafty-en": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-30-jahre-mini-tin-box-zufaellige-variante-deutsch": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-reisegefahrten-booster-display-deutsch": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-25th-anniversary-rayquaza-box-chn": {
       "a": false,
       "p": false
     }
