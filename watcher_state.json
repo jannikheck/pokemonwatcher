@@ -357,7 +357,7 @@
       "p": false
     },
     "pokemon-30th-celebration-futuristic-box-chinesisch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-aura-seeker-m7-booster-display-japanisch": {
@@ -417,7 +417,7 @@
       "p": false
     },
     "pokemon-30th-anniversary-collection-20er-display-japanisch-16-pocket-zip-premium-leather-binder-pink": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30th-anniversary-celebration-booster-pack-tchn": {
@@ -6815,7 +6815,7 @@
       "p": false
     },
     "pokemon-fatale-flammen-display-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-fatale-flammen-top-trainer-box-de": {
@@ -7161,12 +7161,7 @@
       "p": true
     }
   },
-  "TCG Stadium::ALL": {
-    "pokemon-crown-zenith-pikachu-vmax-special-collection-box": {
-      "a": false,
-      "p": false
-    }
-  },
+  "TCG Stadium::ALL": {},
   "Otakura::ALL": {
     "30th-celebration-mini-tin-display-10-mini-tin-pokemon-tcg-eng": {
       "a": false,
