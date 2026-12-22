@@ -381,7 +381,7 @@
       "p": false
     },
     "pokemon-30th-celebration-card-set-komplettset-mit-9-sets-regionen-japanisch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30th-celebration-card-set-paldea-felori-krokel-kwaks-japanisch": {
@@ -417,7 +417,7 @@
       "p": false
     },
     "pokemon-30th-celebration-card-set-kanto-bisasam-glumanda-schiggy-japanisch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-mega-evolution-pitch-black-booster-display-englisch": {
@@ -1273,7 +1273,7 @@
       "p": false
     },
     "pokemon-30th-celebration-premium-deck-set-espeon-umbreon-japanisch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-shining-fates-boltund-v-tin-box-englisch": {
@@ -5003,10 +5003,6 @@
       "p": false
     },
     "pokemon-erste-partner-illustrations-kollektion-serie-2-de": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-blue-sky-stream-booster-kor": {
       "a": true,
       "p": false
     },
@@ -10828,11 +10824,11 @@
       "p": false
     },
     "pokemon-phantasmal-flames-elite-trainer-box": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-black-bolt-elite-trainer-box": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-mega-latias-ex-box": {
@@ -10856,7 +10852,7 @@
       "p": false
     },
     "pokemon-delta-reign-booster-box": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-mega-evolution-delta-reign-3-booster-blister-seel": {
@@ -11168,7 +11164,7 @@
       "p": false
     },
     "pokemon-charizard-ex-special-collection": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-charizard-ultra-premium-collection-box": {
