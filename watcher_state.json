@@ -4827,7 +4827,7 @@
       "p": false
     },
     "pokemon-30th-celebration-booster-eng-1": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-gem-pack-vol-4-display-s-chn": {
@@ -5869,7 +5869,7 @@
       "p": false
     },
     "de-pokemon-poster-kollektion-30-jahre-mbe4": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "nanoblock-pokemon-sets": {
@@ -7498,15 +7498,15 @@
   },
   "TCG Collection::ALL": {
     "mini-lata-caos-creciente-esp": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "caja-de-entrenador-elite-caos-creciente-esp": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "protector-acrilico-cajas-de-sobres-pokemon": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-lata-mega-charizard": {
@@ -7566,7 +7566,7 @@
       "p": false
     },
     "mystery-box": {
-      "a": false,
+      "a": true,
       "p": false
     }
   },
