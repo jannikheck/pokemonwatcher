@@ -1,5 +1,13 @@
 {
   "TCGViert::ALL": {
+    "pokemon-tcg-mega-evolution-flowing-fists-me07-36er-display-en-preorder-februar-limit-1-kunde-beschreibung-beachten": {
+      "a": true,
+      "p": true
+    },
+    "pokemon-tcg-mega-entwicklungen-flinke-fauste-me07-36er-display-de-preorder-februar-limit-1-kunde-beschreibung-beachten": {
+      "a": true,
+      "p": true
+    },
     "pokemon-tcg-mega-evolution-delta-reign-me06-3-pack-blister-en-limit-max-2-person": {
       "a": true,
       "p": false
@@ -13,7 +21,7 @@
       "p": true
     },
     "pokemon-tcg-mega-evolution-delta-reign-me06-elite-trainer-box-en-preorder-06-11-26-limit-1-kunde-beschreibung-beachten": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-first-partner-illustration-collection-booster-collection-vol-3-en": {
@@ -69,7 +77,7 @@
       "p": false
     },
     "pokemon-tcg-pokeball-tin-2025-en-max-3-person": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-tcg-destined-rivals-sv10-elite-trainer-box-en": {
@@ -192,6 +200,14 @@
     }
   },
   "CardCosmos::ALL": {
+    "pokemon-hisui-lektrobal-v-kollektion-deutsch": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-30th-anniversary-quajutsu-ex-card-display-box-chinesisch": {
+      "a": true,
+      "p": false
+    },
     "pokemon-aura-seeker-m7-booster-display-koreanisch": {
       "a": false,
       "p": false
@@ -217,23 +233,23 @@
       "p": false
     },
     "pokemon-white-flare-jumbo-booster-box-chinesisch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-black-bolt-jumbo-booster-display-chinesisch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-weihnachtsgeschenkbundle-l-japanische-display-collection-japanisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-weihnachtsgeschenkbundle-s-30-jahre-pokemon-chinesisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-weihnachtsgeschenkbundle-m-chinesische-display-collection-chinesisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-celebration-booster-bundle-englisch": {
@@ -301,7 +317,7 @@
       "p": false
     },
     "pokemon-30th-celebration-espeon-ex-ultra-premium-collection-englisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pok-mon-30th-celebration-umbreon-ex-ultra-premium-collection-englisch": {
@@ -325,15 +341,15 @@
       "p": false
     },
     "pokemon-30th-celebration-starter-promo-komplettset-mit-27-karten-japanisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-white-flare-csv10-6c-slim-booster-display-chinesisch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-black-bolt-csv10-5c-slim-booster-display-chinesisch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30th-celebration-m6a-booster-koreanisch": {
@@ -4827,7 +4843,7 @@
       "p": false
     },
     "pokemon-30th-celebration-booster-eng-1": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-gem-pack-vol-4-display-s-chn": {
@@ -4871,7 +4887,7 @@
       "p": false
     },
     "pokemon-30th-celebration-booster-s-chn": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30th-celebration-display-s-chn": {
@@ -4978,18 +4994,6 @@
       "a": true,
       "p": false
     },
-    "pokemon-german-booster-bundle-obsidianflammen-entwicklungen-in-paldea-karmesin-purpur-de": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-ultra-booster-bundle-sword-shield-era-eng-1": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-ultra-booster-bundle-scarlet-violet-era-eng": {
-      "a": false,
-      "p": false
-    },
     "pokemon-first-partner-illustration-collection-series-1-booster-eng": {
       "a": true,
       "p": false
@@ -5011,7 +5015,7 @@
       "p": false
     },
     "pokemon-30-jahre-booster-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-csv9-stellar-crystal-slim-booster-s-chn": {
@@ -5351,7 +5355,7 @@
       "p": false
     },
     "pokemon-shining-fates-booster-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-vivid-voltage-booster-eng": {
@@ -6551,7 +6555,7 @@
       "p": false
     },
     "pokemon-30-jahre-figuren-kollektion-mewtu-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-figuren-kollektion-mew-de": {
@@ -7498,15 +7502,15 @@
   },
   "TCG Collection::ALL": {
     "mini-lata-caos-creciente-esp": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "caja-de-entrenador-elite-caos-creciente-esp": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "protector-acrilico-cajas-de-sobres-pokemon": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-lata-mega-charizard": {
@@ -7566,7 +7570,7 @@
       "p": false
     },
     "mystery-box": {
-      "a": true,
+      "a": false,
       "p": false
     }
   },
@@ -7608,7 +7612,7 @@
       "p": false
     },
     "pokemon-mega-aura-seeker-booster-box-jpn": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-mega-evolution-delta-reign-booster-box": {
@@ -7936,7 +7940,7 @@
       "p": false
     },
     "pokemon-mega-storm-emeralda-booster-box-jpn": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-mega-abyss-eye-booster-box-koreansk": {
@@ -10824,7 +10828,7 @@
       "p": false
     },
     "pokemon-phantasmal-flames-elite-trainer-box": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-black-bolt-elite-trainer-box": {
@@ -11164,7 +11168,7 @@
       "p": false
     },
     "pokemon-charizard-ex-special-collection": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-charizard-ultra-premium-collection-box": {
