@@ -200,6 +200,10 @@
     }
   },
   "CardCosmos::ALL": {
+    "pokemon-black-bolt-white-flare-unova-heavy-hitters-premium-collection-englisch": {
+      "a": false,
+      "p": false
+    },
     "pokemon-hisui-lektrobal-v-kollektion-deutsch": {
       "a": false,
       "p": false
@@ -304,10 +308,6 @@
       "a": false,
       "p": false
     },
-    "pokemon-center-special-box-set-hiroshima-jpn": {
-      "a": true,
-      "p": false
-    },
     "pokemon-sv2a-151-20er-display-japanisch": {
       "a": false,
       "p": false
@@ -381,7 +381,7 @@
       "p": false
     },
     "pokemon-30th-celebration-card-set-komplettset-mit-9-sets-regionen-japanisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-celebration-card-set-paldea-felori-krokel-kwaks-japanisch": {
@@ -417,7 +417,7 @@
       "p": false
     },
     "pokemon-30th-celebration-card-set-kanto-bisasam-glumanda-schiggy-japanisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-mega-evolution-pitch-black-booster-display-englisch": {
@@ -5571,7 +5571,7 @@
       "p": false
     },
     "pokemon-30-jahre-mew-figuren-kollektion-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30-jahre-mewtu-figuren-kollektion-de": {
@@ -5852,6 +5852,10 @@
     }
   },
   "YONKO TCG::ALL": {
+    "de-pokemon-figuren-kollektion-mew-mewtu-30-jahre-mbe4": {
+      "a": true,
+      "p": false
+    },
     "de-pokemon-ordner-kollektion-30-jahre-30c": {
       "a": true,
       "p": false
@@ -5861,7 +5865,7 @@
       "p": false
     },
     "de-pokemon-premium-kollektion-ditto-30-jahre": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "de-pokemon-blister-myrapla-duflor-giflor-2-pack": {
@@ -5869,7 +5873,7 @@
       "p": false
     },
     "de-pokemon-poster-kollektion-30-jahre-mbe4": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "nanoblock-pokemon-sets": {
@@ -6543,7 +6547,7 @@
       "p": false
     },
     "pokemon-30-jahre-ditto-premium-kollektion-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-ordner-kollektion-de": {
@@ -7592,7 +7596,7 @@
       "p": false
     },
     "pokemon-tcg-30th-celebration-mewtwo-figure-collection": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-30th-celebration-ditto-premium-collection": {
@@ -8218,7 +8222,7 @@
       "p": false
     },
     "bundle-upc-day-night": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-pre-release-kit-delta-reign": {
