@@ -381,7 +381,7 @@
       "p": false
     },
     "pokemon-30th-celebration-card-set-komplettset-mit-9-sets-regionen-japanisch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30th-celebration-card-set-paldea-felori-krokel-kwaks-japanisch": {
@@ -417,7 +417,7 @@
       "p": false
     },
     "pokemon-30th-celebration-card-set-kanto-bisasam-glumanda-schiggy-japanisch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-mega-evolution-pitch-black-booster-display-englisch": {
@@ -1756,6 +1756,10 @@
     }
   },
   "CrispyCards::ALL": {
+    "crispy-lucky-box-2027-pokemon": {
+      "a": true,
+      "p": false
+    },
     "pokemon-pokemon-deck-crafters-collection-de": {
       "a": true,
       "p": false
@@ -5873,7 +5877,7 @@
       "p": false
     },
     "de-pokemon-poster-kollektion-30-jahre-mbe4": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "nanoblock-pokemon-sets": {
@@ -7580,7 +7584,7 @@
       "p": false
     },
     "pokemon-tcg-30th-celebration-mew-figure-collection": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-first-partner-illustration-collection-series-3": {
