@@ -233,7 +233,7 @@
       "p": false
     },
     "pokemon-pokemon-30th-celebration-elite-trainer-box-englisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-white-flare-jumbo-booster-box-chinesisch": {
@@ -245,15 +245,15 @@
       "p": false
     },
     "pokemon-weihnachtsgeschenkbundle-l-japanische-display-collection-japanisch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-weihnachtsgeschenkbundle-s-30-jahre-pokemon-chinesisch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-weihnachtsgeschenkbundle-m-chinesische-display-collection-chinesisch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30th-celebration-booster-bundle-englisch": {
@@ -433,7 +433,7 @@
       "p": false
     },
     "pokemon-30th-anniversary-collection-20er-display-japanisch-16-pocket-zip-premium-leather-binder-pink": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-anniversary-celebration-booster-pack-tchn": {
@@ -6527,7 +6527,7 @@
       "p": false
     },
     "pokemon-30th-celebration-binder-collection-en": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-ultra-premium-kollektion-nacht-de": {
