@@ -4847,7 +4847,7 @@
       "p": false
     },
     "pokemon-30th-celebration-booster-eng-1": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-gem-pack-vol-4-display-s-chn": {
@@ -5015,7 +5015,7 @@
       "p": false
     },
     "pokemon-30-jahre-booster-eng": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-csv9-stellar-crystal-slim-booster-s-chn": {
@@ -7169,7 +7169,12 @@
       "p": true
     }
   },
-  "TCG Stadium::ALL": {},
+  "TCG Stadium::ALL": {
+    "pokemon-tcg-sword-shield-evolving-skies-booster-display-box-36-packs": {
+      "a": true,
+      "p": false
+    }
+  },
   "Otakura::ALL": {
     "30th-celebration-mini-tin-display-10-mini-tin-pokemon-tcg-eng": {
       "a": false,
@@ -7256,7 +7261,7 @@
       "p": false
     },
     "30th-celebration-booster-bundle-6-buste-pokemon-tcg-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "bundle-completo-megaevoluzione-dominio-delta-ita": {
@@ -10872,7 +10877,7 @@
       "p": false
     },
     "pokemon-eevee-evolutions-tin-2021-1-pc-random-art": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30th-celebration-mini-tin-1-pc": {
