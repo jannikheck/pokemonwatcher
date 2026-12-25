@@ -377,7 +377,7 @@
       "p": false
     },
     "pokemon-30th-celebration-card-set-komplettset-mit-9-sets-regionen-japanisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-celebration-card-set-paldea-felori-krokel-kwaks-japanisch": {
@@ -413,7 +413,7 @@
       "p": false
     },
     "pokemon-30th-celebration-card-set-kanto-bisasam-glumanda-schiggy-japanisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-mega-evolution-pitch-black-booster-display-englisch": {
@@ -7170,6 +7170,14 @@
     }
   },
   "TCG Stadium::ALL": {
+    "pokemon-tcg-scarlet-violet-10-5-white-flare-binder-collection": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-tcg-scarlet-violet-10-5-black-bolt-binder-collection": {
+      "a": true,
+      "p": false
+    },
     "pokemon-tcg-sword-shield-evolving-skies-booster-display-box-36-packs": {
       "a": true,
       "p": false
