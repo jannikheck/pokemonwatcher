@@ -201,7 +201,7 @@
   },
   "CardCosmos::ALL": {
     "pokemon-black-bolt-white-flare-unova-heavy-hitters-premium-collection-englisch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-hisui-lektrobal-v-kollektion-deutsch": {
@@ -337,7 +337,7 @@
       "p": false
     },
     "pokemon-30th-celebration-starter-promo-komplettset-mit-27-karten-japanisch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-white-flare-csv10-6c-slim-booster-display-chinesisch": {
@@ -7170,12 +7170,20 @@
     }
   },
   "TCG Stadium::ALL": {
+    "pokemon-back-to-school-blister-with-pokemon-eraser-tcg-evolving-skies-copy": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-trading-card-game-back-to-school-blister-with-pokemon-eraser-assortment": {
+      "a": true,
+      "p": false
+    },
     "pokemon-tcg-scarlet-violet-10-5-unova-poster-collection": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-crown-zenith-pin-collection-set-of-3-preorder": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-tcg-scarlet-and-violet-journey-together-three-booster-blister-style-may-vary": {
@@ -8447,7 +8455,7 @@
       "p": false
     },
     "pokemon-tcg-mega-evolution-4-chaos-rising-elite-trainer-box": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-mega-evolution-4-chaos-rising-booster-display-36-booster": {
