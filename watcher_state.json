@@ -5247,7 +5247,7 @@
       "p": false
     },
     "pokemon-obsidian-flames-booster-englisch-1": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-csv6c-true-mystic-slim-booster-s-chn": {
@@ -5861,7 +5861,7 @@
       "p": false
     },
     "de-pokemon-ordner-kollektion-30-jahre-30c": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "de-pokemon-kampfdecks-30-jahre-psiana-ex-nachtara-ex": {
@@ -6519,7 +6519,7 @@
       "p": false
     },
     "pokemon-delta-reign-display-en": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-dunkelnacht-build-battle-de": {
@@ -7170,6 +7170,10 @@
     }
   },
   "TCG Stadium::ALL": {
+    "pokemon-tcg-scarlet-violet-10-5-unova-poster-collection": {
+      "a": false,
+      "p": false
+    },
     "pokemon-crown-zenith-pin-collection-set-of-3-preorder": {
       "a": false,
       "p": false
