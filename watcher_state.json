@@ -5535,15 +5535,15 @@
   },
   "Major Cards TCG::ALL": {
     "pokemon-mega-entwicklung-booster-display-36-booster-de-b-ware-folienriss": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "erhabene-helden-30-jahre-ordner-bundle-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-kampfdeck-nachtara-ex-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-kampfdeck-psiana-ex-victini-de": {
@@ -5603,11 +5603,11 @@
       "p": false
     },
     "pokemon-30th-celebration-sylveon-ex-box-en": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-celebration-poster-collection-en": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-boosterbundle-de": {
@@ -7171,11 +7171,11 @@
   },
   "TCG Stadium::ALL": {
     "pokemon-tcg-scarlet-violet-10-5-white-flare-binder-collection": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-scarlet-violet-10-5-black-bolt-binder-collection": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-sword-shield-evolving-skies-booster-display-box-36-packs": {
@@ -8097,7 +8097,7 @@
       "p": false
     },
     "pokemon-tcg-mega-moonlit-tin-mega-gengar-ex": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-mega-evolution-ascended-heroes-first-partner-deluxe-pin-collection": {
