@@ -373,7 +373,7 @@
       "p": false
     },
     "pokemon-aura-seeker-m7-booster-display-japanisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-celebration-card-set-komplettset-mit-9-sets-regionen-japanisch": {
@@ -1765,7 +1765,7 @@
       "p": false
     },
     "pokemon-trainer-toolkit-2023-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-mega-heroes-mini-tin-eng": {
@@ -2317,7 +2317,7 @@
       "p": false
     },
     "pokemon-perfect-order-checklane-blister-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-chaos-rising-checklane-blister-eng": {
@@ -4363,10 +4363,6 @@
       "p": false
     },
     "pokemon-ascended-heroes-elite-trainer-box-englisch": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-ascended-heroes-booster-bundle-englisch": {
       "a": true,
       "p": false
     },
@@ -7166,32 +7162,20 @@
     }
   },
   "TCG Stadium::ALL": {
+    "pokemon-scarlet-and-violet-151-ultra-premium-collection-preorder": {
+      "a": true,
+      "p": true
+    },
     "pokemon-back-to-school-blister-with-pokemon-eraser-tcg-evolving-skies-copy": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-trading-card-game-back-to-school-blister-with-pokemon-eraser-assortment": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-scarlet-violet-10-5-unova-poster-collection": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-crown-zenith-pin-collection-set-of-3-preorder": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-tcg-scarlet-and-violet-journey-together-three-booster-blister-style-may-vary": {
       "a": true,
-      "p": false
-    },
-    "pokemon-tcg-scarlet-violet-10-5-white-flare-binder-collection": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-scarlet-violet-10-5-black-bolt-binder-collection": {
-      "a": false,
       "p": false
     },
     "pokemon-tcg-sword-shield-evolving-skies-booster-display-box-36-packs": {
