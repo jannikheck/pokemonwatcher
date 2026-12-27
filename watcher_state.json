@@ -4838,10 +4838,6 @@
       "a": true,
       "p": false
     },
-    "pokemon-paldea-evolved-display-eng": {
-      "a": true,
-      "p": false
-    },
     "pokemon-twilight-masquerade-display-eng": {
       "a": false,
       "p": false
@@ -4955,7 +4951,7 @@
       "p": false
     },
     "pokemon-paldea-evolved-booster-eng": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-destined-rivals-elite-trainer-box-eng-kopie": {
@@ -5207,7 +5203,7 @@
       "p": false
     },
     "pokemon-erhabene-helden-booster-de-1": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-astralglanz-booster-deutsch": {
@@ -5287,7 +5283,7 @@
       "p": false
     },
     "pokemon-evolving-skies-booster-eng": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-prismatische-entwicklungen-mini-tin-display-de": {
