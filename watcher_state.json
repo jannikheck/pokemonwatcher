@@ -4907,7 +4907,7 @@
       "p": false
     },
     "pokemon-fatale-flammen-booster-de-1": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-collect-151-journey-slim-booster-s-chn": {
@@ -4927,7 +4927,7 @@
       "p": false
     },
     "pokemon-gem-pack-vol-1-promo-booster-cn": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-phantasmal-flames-sleeved-booster-eng": {
@@ -7175,11 +7175,11 @@
       "p": false
     },
     "pokemon-tcg-scarlet-violet-10-5-unova-poster-collection": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-crown-zenith-pin-collection-set-of-3-preorder": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-scarlet-and-violet-journey-together-three-booster-blister-style-may-vary": {
