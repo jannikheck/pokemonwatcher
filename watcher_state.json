@@ -53,7 +53,7 @@
       "p": true
     },
     "pokemon-tcg-erhabene-helden-me2-5-mega-premium-poster-kollektion-de-random-preorder-20-03-2026-limit-2-person": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-mega-entwicklungen-wachsendes-chaos-me04-36er-display-de-vvk-22-05-26-limit-1-person": {
@@ -103,7 +103,7 @@
       "p": false
     },
     "pokemon-tcg-mega-evolution-delta-reign-delta-herrschaft-booster-bundle-englisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-mega-evolution-flowing-fists-top-trainer-box-deutsch-exklusiver-bundartikel": {
@@ -2725,7 +2725,7 @@
       "p": false
     },
     "pokemon-rapid-strike-urshifu-vmax-premium-collection-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-professor-juniper-premium-tournament-collection-box-eng": {
@@ -7167,11 +7167,11 @@
   },
   "TCG Stadium::ALL": {
     "pokemon-back-to-school-blister-with-pokemon-eraser-tcg-evolving-skies-copy": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-trading-card-game-back-to-school-blister-with-pokemon-eraser-assortment": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-scarlet-violet-10-5-unova-poster-collection": {
@@ -8242,6 +8242,26 @@
     }
   },
   "Templars Arena::ALL": {
+    "pokemon-tcg-mega-evolution-flowing-fists-me07-3-pack-blister-english": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-tcg-mega-evolution-flowing-fists-me07-checklane-blister-english": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-tcg-mega-evolution-flowing-fists-me07-booster-bundle-6-packs-english": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-tcg-mega-evolution-flowing-fists-me07-booster-box-36-packs-english": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-tcg-mega-evolution-flowing-fists-me07-elite-trainer-box-9-packs-english": {
+      "a": true,
+      "p": false
+    },
     "pokemon-tcg-flowing-fists-prerelease-event-ticket": {
       "a": true,
       "p": false
@@ -8584,10 +8604,6 @@
     },
     "acrylic-protection-for-pokemon-booster-boxes": {
       "a": true,
-      "p": false
-    },
-    "pokemon-obsidian-flames-3-pack-blister-eevee": {
-      "a": false,
       "p": false
     }
   },
