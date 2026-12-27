@@ -2397,11 +2397,11 @@
       "p": false
     },
     "pokemon-erhabene-helden-mega-flambirex-ex-box-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-erhabene-helden-mega-impergator-ex-box-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-erhabene-helden-mega-meganie-ex-box-de": {
@@ -5007,7 +5007,7 @@
       "p": false
     },
     "pokemon-30-jahre-booster-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-csv9-stellar-crystal-slim-booster-s-chn": {
@@ -5527,7 +5527,7 @@
   },
   "Major Cards TCG::ALL": {
     "pokemon-mega-entwicklung-booster-display-36-booster-de-b-ware-folienriss": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "erhabene-helden-30-jahre-ordner-bundle-de": {
@@ -5595,11 +5595,11 @@
       "p": false
     },
     "pokemon-30th-celebration-sylveon-ex-box-en": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30th-celebration-poster-collection-en": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30-jahre-boosterbundle-de": {
@@ -5823,7 +5823,7 @@
       "p": false
     },
     "pokemon-me02-5-erhabene-helden-top-trainer-box-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-151-poster-kollektion": {
@@ -7175,7 +7175,7 @@
       "p": false
     },
     "pokemon-tcg-scarlet-and-violet-journey-together-three-booster-blister-style-may-vary": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-sword-shield-evolving-skies-booster-display-box-36-packs": {
@@ -7969,7 +7969,7 @@
       "p": false
     },
     "pokemon-mega-abyss-eye-booster-box-japansk": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-mega-nihil-zero-booster-box-koreansk": {
