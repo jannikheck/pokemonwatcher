@@ -5531,7 +5531,7 @@
       "p": false
     },
     "erhabene-helden-30-jahre-ordner-bundle-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30-jahre-kampfdeck-nachtara-ex-de": {
@@ -11057,7 +11057,7 @@
       "p": false
     },
     "pokemon-prismatic-evolutions-poster-collection": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-prismatic-evolutions-super-premium-collection": {
