@@ -17,7 +17,7 @@
       "p": false
     },
     "pokemon-tcg-greninja-sylveon-ex-4er-tin-30th-celebration-en-random-limit-2-person-preorder-16-09-2026-beschreibung-lesen": {
-      "a": false,
+      "a": true,
       "p": true
     },
     "pokemon-tcg-mega-evolution-delta-reign-me06-elite-trainer-box-en-preorder-06-11-26-limit-1-kunde-beschreibung-beachten": {
@@ -51,10 +51,6 @@
     "pokemon-tcg-mega-evolution-pitch-black-me05-elite-trainer-box-en-preorder-17-07-26-limit-1-kunde": {
       "a": false,
       "p": true
-    },
-    "pokemon-tcg-erhabene-helden-me2-5-mega-premium-poster-kollektion-de-random-preorder-20-03-2026-limit-2-person": {
-      "a": false,
-      "p": false
     },
     "pokemon-tcg-mega-entwicklungen-wachsendes-chaos-me04-36er-display-de-vvk-22-05-26-limit-1-person": {
       "a": false,
@@ -1277,7 +1273,7 @@
       "p": false
     },
     "pok-mon-ninja-spinner-booster-pack-japanisch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-vmax-gift-box-flamara-chn": {
@@ -2161,7 +2157,7 @@
       "p": false
     },
     "pokemon-illumina-city-mini-tin-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-enhanced-2-pack-blister-2026-de": {
@@ -2353,7 +2349,7 @@
       "p": false
     },
     "pokemon-wachsendes-chaos-display-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-wachsendes-chaos-top-trainer-box-de": {
@@ -4788,10 +4784,6 @@
     },
     "pokemon-dschungel-light-booster-knnuddeluff-de": {
       "a": true,
-      "p": false
-    },
-    "pokemon-surging-sparks-booster-eng": {
-      "a": false,
       "p": false
     },
     "pokemon-mewtwo-vstar-box-s-chn": {
@@ -7592,12 +7584,20 @@
     }
   },
   "TCGStore.se::ALL": {
+    "pokemon-tcg-mega-forces-tin": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-mega-evolution-delta-reign-elite-trainer-box": {
+      "a": true,
+      "p": false
+    },
     "pokemon-mega-evolution-ascended-heroes-mini-tins-5-pack": {
       "a": true,
       "p": false
     },
     "pokemon-tcg-30th-celebration-mew-figure-collection": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-tcg-first-partner-illustration-collection-series-3": {
@@ -7613,7 +7613,7 @@
       "p": false
     },
     "pokemon-tcg-30th-celebration-mewtwo-figure-collection": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-tcg-30th-celebration-ditto-premium-collection": {
@@ -7629,7 +7629,7 @@
       "p": false
     },
     "pokemon-mega-aura-seeker-booster-box-jpn": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-mega-evolution-delta-reign-booster-box": {
@@ -7729,7 +7729,7 @@
       "p": false
     },
     "pokemon-30th-celebration-booster-box-jpn": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-mega-inferno-x-booster-box-koreansk": {
@@ -7957,7 +7957,7 @@
       "p": false
     },
     "pokemon-mega-storm-emeralda-booster-box-jpn": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-mega-abyss-eye-booster-box-koreansk": {
@@ -7969,7 +7969,7 @@
       "p": false
     },
     "pokemon-mega-abyss-eye-booster-box-japansk": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-mega-nihil-zero-booster-box-koreansk": {
@@ -10861,7 +10861,7 @@
       "p": false
     },
     "pokemon-phantasmal-flames-elite-trainer-box": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-black-bolt-elite-trainer-box": {
