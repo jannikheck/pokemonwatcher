@@ -892,7 +892,15 @@
       "a": false,
       "p": false
     },
+    "pokemon-collect-151-hope-coin-set-ex-chn": {
+      "a": false,
+      "p": false
+    },
     "pokemon-sammelkoffer-glurak-herbst-2023-deutsch": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-collect-151-hope-coin-set-chn": {
       "a": false,
       "p": false
     },
@@ -7159,7 +7167,7 @@
       "p": false
     },
     "pokemon-chilling-reign-decidueye-premium-checklane-blister-factory-packaging-error-upside-down-pack-copy": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-chilling-reign-decidueye-premium-checklane-blister-factory-packaging-error-upside-down-pack": {
@@ -7592,6 +7600,10 @@
     }
   },
   "TCGStore.se::ALL": {
+    "pokemon-tcg-unova-heavy-hitters-premium-collection": {
+      "a": true,
+      "p": false
+    },
     "pokemon-tcg-mega-forces-tin": {
       "a": true,
       "p": false
@@ -11213,7 +11225,7 @@
       "p": false
     },
     "pokemon-charizard-ultra-premium-collection-box": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-charizard-ex-super-premium-collection": {
