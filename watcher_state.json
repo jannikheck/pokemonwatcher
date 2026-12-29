@@ -17,7 +17,7 @@
       "p": false
     },
     "pokemon-tcg-greninja-sylveon-ex-4er-tin-30th-celebration-en-random-limit-2-person-preorder-16-09-2026-beschreibung-lesen": {
-      "a": true,
+      "a": false,
       "p": true
     },
     "pokemon-tcg-mega-evolution-delta-reign-me06-elite-trainer-box-en-preorder-06-11-26-limit-1-kunde-beschreibung-beachten": {
@@ -7154,6 +7154,18 @@
     }
   },
   "TCG Stadium::ALL": {
+    "pokemon-tcg-lechonk-back-to-school-eraser-blister-upside-down-pack-error-2023": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-chilling-reign-decidueye-premium-checklane-blister-factory-packaging-error-upside-down-pack-copy": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-chilling-reign-decidueye-premium-checklane-blister-factory-packaging-error-upside-down-pack": {
+      "a": true,
+      "p": false
+    },
     "pokemon-scarlet-and-violet-151-ultra-premium-collection-preorder": {
       "a": true,
       "p": true
@@ -7163,10 +7175,6 @@
       "p": false
     },
     "pokemon-trading-card-game-back-to-school-blister-with-pokemon-eraser-assortment": {
-      "a": true,
-      "p": false
-    },
-    "pokemon-tcg-scarlet-and-violet-journey-together-three-booster-blister-style-may-vary": {
       "a": false,
       "p": false
     },
@@ -7973,7 +7981,7 @@
       "p": false
     },
     "pokemon-mega-nihil-zero-booster-box-koreansk": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-mega-ninja-spinner-booster-box-japansk": {
@@ -10893,7 +10901,7 @@
       "p": false
     },
     "pokemon-mega-evolution-delta-reign-3-booster-blister-seel": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-celebration-ultra-premium-collection-set-of-2": {
@@ -10929,7 +10937,7 @@
       "p": false
     },
     "pokemon-coffret-collection-premium-pouvoirs-en-evolution-fr": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pok-151-poster-collection-fr": {
