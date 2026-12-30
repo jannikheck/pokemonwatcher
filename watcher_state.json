@@ -4367,7 +4367,7 @@
       "p": false
     },
     "pokemon-ascended-heroes-elite-trainer-box-englisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-phantasmal-flames-display-englisch": {
@@ -5639,7 +5639,7 @@
       "p": false
     },
     "pokemon-30-jahre-ordner-kollektion-deutsch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-top-trainer-box-deutsch": {
@@ -6539,7 +6539,7 @@
       "p": false
     },
     "pokemon-30-jahre-ditto-premium-kollektion-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30-jahre-ordner-kollektion-de": {
@@ -6547,11 +6547,11 @@
       "p": false
     },
     "pokemon-30-jahre-figuren-kollektion-mewtu-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30-jahre-figuren-kollektion-mew-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-delta-herrschaft-top-trainer-box-de": {
@@ -7169,10 +7169,6 @@
     "pokemon-scarlet-and-violet-151-ultra-premium-collection-preorder": {
       "a": true,
       "p": true
-    },
-    "pokemon-back-to-school-blister-with-pokemon-eraser-tcg-evolving-skies-copy": {
-      "a": false,
-      "p": false
     },
     "pokemon-trading-card-game-back-to-school-blister-with-pokemon-eraser-assortment": {
       "a": false,
@@ -8935,7 +8931,7 @@
       "p": false
     },
     "pokemon-tcg-pitch-black-booster-box": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-pitch-black-3-pack-booster-blister-binacle": {
@@ -11173,7 +11169,7 @@
       "p": false
     },
     "pokemon-black-bolt-white-flare-illustration-collection-victini": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-black-bolt-binder-collection": {
