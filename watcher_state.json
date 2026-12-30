@@ -413,7 +413,7 @@
       "p": false
     },
     "pokemon-mega-evolution-pitch-black-booster-display-englisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-celebration-sylveon-ex-collection-englisch": {
@@ -3137,7 +3137,7 @@
       "p": false
     },
     "pokemon-mega-glurak-x-ex-ultra-premium-kollektion": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-prismatic-evolutions-premium-figure-collection": {
@@ -4638,6 +4638,10 @@
     }
   },
   "FantasiaCards::ALL": {
+    "pokemon-surging-sparks-booster-eng-1": {
+      "a": true,
+      "p": false
+    },
     "pokemon-delta-herrschaft-top-trainer-box-de-1": {
       "a": true,
       "p": false
@@ -4835,7 +4839,7 @@
       "p": false
     },
     "pokemon-30th-celebration-booster-eng-1": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-gem-pack-vol-4-display-s-chn": {
@@ -5404,10 +5408,6 @@
       "a": false,
       "p": false
     },
-    "mega-entwicklungen-delta-herrschaft-top-trainer-box-de": {
-      "a": false,
-      "p": false
-    },
     "acryl-case-f-r-pokemon-regular-tin": {
       "a": false,
       "p": false
@@ -5869,7 +5869,7 @@
       "p": false
     },
     "nanoblock-pokemon-sets": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "de-pokemon-kampfdecks": {
@@ -6495,7 +6495,7 @@
   },
   "Cardcorner::ALL": {
     "pokemon-30th-celebration-mini-tin-en": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-celebration-booster-bundle-en": {
@@ -6543,7 +6543,7 @@
       "p": false
     },
     "pokemon-30-jahre-ordner-kollektion-de": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30-jahre-figuren-kollektion-mewtu-de": {
@@ -6691,7 +6691,7 @@
       "p": false
     },
     "pokemon-wachsendes-chaos-display-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-wachsendes-chaos-top-trainer-box-de": {
@@ -7901,7 +7901,7 @@
       "p": false
     },
     "pokemon-sword-shield-battle-region-booster-box": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-scarlet-violet-shiny-treasure-booster-box": {
@@ -10777,7 +10777,7 @@
       "p": false
     },
     "pokemon-virizion-v-box": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-pokemon-go-elite-trainer-box": {
@@ -10873,7 +10873,7 @@
       "p": false
     },
     "pokemon-phantasmal-flames-elite-trainer-box": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-black-bolt-elite-trainer-box": {
@@ -10941,7 +10941,7 @@
       "p": false
     },
     "pokemon-coffret-collection-premium-pouvoirs-en-evolution-fr": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pok-151-poster-collection-fr": {
@@ -11069,7 +11069,7 @@
       "p": false
     },
     "pokemon-prismatic-evolutions-poster-collection": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-prismatic-evolutions-super-premium-collection": {
@@ -11169,7 +11169,7 @@
       "p": false
     },
     "pokemon-black-bolt-white-flare-illustration-collection-victini": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-black-bolt-binder-collection": {
@@ -11213,15 +11213,15 @@
       "p": false
     },
     "pokemon-charizard-ex-special-collection": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-charizard-ultra-premium-collection-box": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-charizard-ex-super-premium-collection": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-clay-burst-booster-box-kr": {
