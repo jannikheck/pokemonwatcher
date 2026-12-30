@@ -209,7 +209,7 @@
       "p": false
     },
     "pokemon-aura-seeker-m7-booster-display-koreanisch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "cardcosmos-magnetic-acryl-case-booster-bundle": {
@@ -425,7 +425,7 @@
       "p": false
     },
     "pokemon-30th-anniversary-collection-20er-display-japanisch-16-pocket-zip-premium-leather-binder-pink": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-30th-anniversary-celebration-booster-pack-tchn": {
@@ -4349,7 +4349,7 @@
       "p": false
     },
     "pokemon-temporal-forces-36er-display": {
-      "a": true,
+      "a": false,
       "p": true
     },
     "pokemon-sv4-5-paldean-fates-elite-trainer-box": {
@@ -5844,6 +5844,14 @@
     }
   },
   "YONKO TCG::ALL": {
+    "de-pokemon-box-mega-rayquaza-ex-premium-turnierkollektion": {
+      "a": false,
+      "p": true
+    },
+    "de-pokemon-box-valentinstag-kollektion-2027": {
+      "a": false,
+      "p": true
+    },
     "de-pokemon-figuren-kollektion-mew-mewtu-30-jahre-mbe4": {
       "a": false,
       "p": false
@@ -7159,7 +7167,7 @@
   },
   "TCG Stadium::ALL": {
     "pokemon-v-union-special-collection": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-lechonk-back-to-school-eraser-blister-upside-down-pack-error-2023": {
@@ -7175,7 +7183,7 @@
       "p": false
     },
     "pokemon-tcg-sword-shield-evolving-skies-booster-display-box-36-packs": {
-      "a": true,
+      "a": false,
       "p": false
     }
   },
@@ -7637,7 +7645,7 @@
       "p": false
     },
     "pokemon-mega-aura-seeker-booster-box-jpn": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-mega-evolution-delta-reign-booster-box": {
@@ -7965,7 +7973,7 @@
       "p": false
     },
     "pokemon-mega-storm-emeralda-booster-box-jpn": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-mega-abyss-eye-booster-box-koreansk": {
