@@ -237,7 +237,7 @@
       "p": false
     },
     "pokemon-weihnachtsgeschenkbundle-l-japanische-display-collection-japanisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-weihnachtsgeschenkbundle-s-30-jahre-pokemon-chinesisch": {
@@ -7158,6 +7158,10 @@
     }
   },
   "TCG Stadium::ALL": {
+    "pokemon-v-union-special-collection": {
+      "a": true,
+      "p": false
+    },
     "pokemon-tcg-lechonk-back-to-school-eraser-blister-upside-down-pack-error-2023": {
       "a": true,
       "p": false
@@ -7167,7 +7171,7 @@
       "p": true
     },
     "pokemon-back-to-school-blister-with-pokemon-eraser-tcg-evolving-skies-copy": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-trading-card-game-back-to-school-blister-with-pokemon-eraser-assortment": {
@@ -8291,7 +8295,7 @@
       "p": false
     },
     "pokemon-delta-reign-booster-box-18-boosters-english": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-celebration-mew-figure-collection": {
