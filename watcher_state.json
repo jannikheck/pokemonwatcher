@@ -225,7 +225,7 @@
       "p": false
     },
     "pokemon-gem-pack-vol-8-booster-box-chinesisch": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-white-flare-jumbo-booster-box-chinesisch": {
@@ -245,7 +245,7 @@
       "p": false
     },
     "pokemon-weihnachtsgeschenkbundle-m-chinesische-display-collection-chinesisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-celebration-booster-bundle-englisch": {
@@ -853,7 +853,7 @@
       "p": false
     },
     "pokemon-terastal-gathering-eevee-friends-gift-box-chinesisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-enigmaras-wampitz-ex-premium-kollektion-de": {
@@ -5523,11 +5523,11 @@
   },
   "Major Cards TCG::ALL": {
     "pokemon-mega-entwicklung-booster-display-36-booster-de-b-ware-folienriss": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "erhabene-helden-30-jahre-ordner-bundle-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-kampfdeck-nachtara-ex-de": {
@@ -5563,7 +5563,7 @@
       "p": false
     },
     "pokemon-30-jahre-mew-figuren-kollektion-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-mewtu-figuren-kollektion-de": {
@@ -5583,7 +5583,7 @@
       "p": false
     },
     "pokemon-mega-entwicklung-booster-display-36-booster-deutsch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-celebration-greninja-ex-box-englisch": {
@@ -5591,11 +5591,11 @@
       "p": false
     },
     "pokemon-30th-celebration-sylveon-ex-box-en": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30th-celebration-poster-collection-en": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-boosterbundle-de": {
@@ -5603,7 +5603,7 @@
       "p": false
     },
     "pokemon-30-jahre-espeon-ex-umbreon-ex-sammlerbox-chinesisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-poster-kollektion-deutsch": {
@@ -5647,7 +5647,7 @@
       "p": false
     },
     "pokemon-30th-celebration-elite-trainer-box-englisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-terastal-gathering-gift-box-sylveon-feelinara-chinesisch": {
@@ -5675,7 +5675,7 @@
       "p": false
     },
     "pokemon-ewige-rivalen-destined-rivals-elite-trainer-box-englisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-prismatische-entwicklungen-super-premium-kollektion-de": {
@@ -5819,7 +5819,7 @@
       "p": false
     },
     "pokemon-me02-5-erhabene-helden-top-trainer-box-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-151-poster-kollektion": {
@@ -7166,12 +7166,16 @@
     }
   },
   "TCG Stadium::ALL": {
+    "pre-order-mega-rayquaza-premium-tournament-collection-copy": {
+      "a": true,
+      "p": true
+    },
     "pokemon-v-union-special-collection": {
       "a": false,
       "p": false
     },
     "pokemon-tcg-lechonk-back-to-school-eraser-blister-upside-down-pack-error-2023": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-scarlet-and-violet-151-ultra-premium-collection-preorder": {
@@ -8242,6 +8246,26 @@
     }
   },
   "Templars Arena::ALL": {
+    "pokemon-tcg-mega-rayquaza-ex-premium-tournament-collection-english": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-tcg-heroic-charge-tin-assorted-designs-english": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-tcg-valentine-s-box-2027-20-booster-packs-english": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-tcg-pokemon-day-2027-collection-stamped-pikachu-3-booster-packs-english": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-tcg-mega-evolution-flowing-fists-me07-prerelease-kit-english": {
+      "a": false,
+      "p": false
+    },
     "pokemon-tcg-mega-evolution-flowing-fists-me07-3-pack-blister-english": {
       "a": false,
       "p": false
@@ -10764,8 +10788,20 @@
     }
   },
   "BESCARDS::ALL": {
+    "pokemon-30th-celebration-figure-collection-mewto": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-30th-celebration-ditto-premium-collection-1": {
+      "a": false,
+      "p": false
+    },
+    "pokemon-30th-celebration-ditto-premium-collection": {
+      "a": false,
+      "p": false
+    },
     "pokemon-tcg-swsh-12-5-crown-zenith-morpeko-v-union-box": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-vivid-voltage-booster-box": {
@@ -11121,7 +11157,7 @@
       "p": false
     },
     "pokemon-2-pack-pin-blister-jirachi-celebi": {
-      "a": false,
+      "a": true,
       "p": false
     },
     "pokemon-ancient-roar-booster-box-kr": {
@@ -11221,7 +11257,7 @@
       "p": false
     },
     "pokemon-charizard-ex-special-collection": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-charizard-ultra-premium-collection-box": {
@@ -11238,10 +11274,6 @@
     },
     "pokemon-coffret-dresseur-delite-de-rivalites-destinees-fr": {
       "a": false,
-      "p": false
-    },
-    "pokemon-combined-powers-premium-collection": {
-      "a": true,
       "p": false
     }
   },
