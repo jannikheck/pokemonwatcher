@@ -7162,15 +7162,19 @@
     }
   },
   "TCG Stadium::ALL": {
+    "pokemon-tcg-professor-juniper-premium-tournament-collection-preorder": {
+      "a": true,
+      "p": false
+    },
+    "prismatic-evolutions-poster-collection": {
+      "a": true,
+      "p": false
+    },
     "pre-order-mega-rayquaza-premium-tournament-collection-copy": {
       "a": false,
       "p": true
     },
     "pokemon-v-union-special-collection": {
-      "a": false,
-      "p": false
-    },
-    "pokemon-tcg-lechonk-back-to-school-eraser-blister-upside-down-pack-error-2023": {
       "a": false,
       "p": false
     },
