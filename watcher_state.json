@@ -1265,7 +1265,7 @@
       "p": false
     },
     "pokemon-ninja-spinner-binder-bundle-japanisch": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-vmax-gift-box-blitza-chn": {
@@ -5416,10 +5416,6 @@
       "a": false,
       "p": false
     },
-    "30th-celebration-elite-trainer-box-en": {
-      "a": false,
-      "p": false
-    },
     "mega-entwicklungen-delta-herrschaft-jurob-3-pack-blister-de": {
       "a": false,
       "p": false
@@ -6543,7 +6539,7 @@
       "p": false
     },
     "pokemon-30-jahre-ditto-premium-kollektion-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-ordner-kollektion-de": {
@@ -6595,7 +6591,7 @@
       "p": false
     },
     "pokemon-30-jahre-poster-kollektion-de": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-30-jahre-top-trainer-box-de": {
@@ -7162,6 +7158,18 @@
     }
   },
   "TCG Stadium::ALL": {
+    "pokemon-pokemon-go-radiant-eevee-premium-collection-preorder": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-morpeko-v-union-special-collection-preorder": {
+      "a": true,
+      "p": false
+    },
+    "pokemon-crown-zenith-morpeko-v-union-premium-playmat-collection-preorder": {
+      "a": false,
+      "p": false
+    },
     "pokemon-tcg-professor-juniper-premium-tournament-collection-preorder": {
       "a": true,
       "p": false
@@ -10921,7 +10929,7 @@
       "p": false
     },
     "pokemon-black-bolt-elite-trainer-box": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-mega-latias-ex-box": {
