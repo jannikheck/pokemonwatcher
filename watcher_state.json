@@ -5396,10 +5396,6 @@
       "a": false,
       "p": false
     },
-    "30-jahre-booster-bundle-de": {
-      "a": false,
-      "p": false
-    },
     "pokemon-deckbau-kollektion-de": {
       "a": false,
       "p": false
@@ -7167,7 +7163,7 @@
   },
   "TCG Stadium::ALL": {
     "pre-order-mega-rayquaza-premium-tournament-collection-copy": {
-      "a": true,
+      "a": false,
       "p": true
     },
     "pokemon-v-union-special-collection": {
@@ -8255,7 +8251,7 @@
       "p": false
     },
     "pokemon-tcg-valentine-s-box-2027-20-booster-packs-english": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-tcg-pokemon-day-2027-collection-stamped-pikachu-3-booster-packs-english": {
