@@ -5227,7 +5227,7 @@
       "p": false
     },
     "pokemon-fusion-strike-booster-englisch-1": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-glurak-gift-box-cn": {
@@ -5836,6 +5836,10 @@
     }
   },
   "YONKO TCG::ALL": {
+    "ultra-pro-pokemon-wrap-tower-deck-box-psiana-nachtara": {
+      "a": true,
+      "p": true
+    },
     "de-pokemon-box-mega-rayquaza-ex-premium-turnierkollektion": {
       "a": false,
       "p": true
@@ -5863,6 +5867,26 @@
     "de-pokemon-blister-myrapla-duflor-giflor-2-pack": {
       "a": false,
       "p": false
+    },
+    "ultra-pro-pokemon-die-cut-playmat-evoli-psiana-nachtara": {
+      "a": true,
+      "p": true
+    },
+    "ultra-pro-pokemon-elite-series-apex-sleeves-psiana-nachtara": {
+      "a": true,
+      "p": true
+    },
+    "ultra-pro-pokemon-elite-series-12-pocket-zippered-pro-binder-psiana-nachtara": {
+      "a": true,
+      "p": true
+    },
+    "ultra-pro-pokemon-elite-series-9-pocket-zippered-pro-binder-psiana-nachtara": {
+      "a": true,
+      "p": true
+    },
+    "ultra-pro-pokemon-elite-series-foil-playmat-psiana-nachtara": {
+      "a": true,
+      "p": true
     },
     "de-pokemon-poster-kollektion-30-jahre-mbe4": {
       "a": false,
@@ -7187,7 +7211,7 @@
       "p": false
     },
     "pokemon-scarlet-and-violet-151-ultra-premium-collection-preorder": {
-      "a": true,
+      "a": false,
       "p": true
     },
     "pokemon-trading-card-game-back-to-school-blister-with-pokemon-eraser-assortment": {
@@ -7249,7 +7273,7 @@
       "p": false
     },
     "bundle-2-booster-bundle-delta-reign-1-booster-bundle-30th-celebration-eng": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "bundle-6-buste-30-anniversario-6-bustine-buio-pesto-pokemon-tcg-ita": {
@@ -11109,7 +11133,7 @@
       "p": false
     },
     "pokemon-prismatic-evolutions-elite-trainer-box": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-prismatic-evolutions-booster-bundle": {
@@ -11273,7 +11297,7 @@
       "p": false
     },
     "pokemon-charizard-ex-super-premium-collection": {
-      "a": true,
+      "a": false,
       "p": false
     },
     "pokemon-clay-burst-booster-box-kr": {
